@@ -74,8 +74,8 @@ section{padding-top:22px}
 .viewer.max{position:fixed;left:0;right:0;top:0;bottom:calc(var(--navh) + env(safe-area-inset-bottom));z-index:50;margin:0;background:var(--bg)}
 .viewer.max .stage{height:100%}
 body.vmax{overflow:hidden}
-.illus{position:absolute;left:8px;right:52px;bottom:6px;margin:0;font-size:11px;line-height:1.35;color:#46515e;pointer-events:none}
-:root[data-theme=dark] .illus{color:#c3ccd8}
+.illus{position:absolute;left:8px;right:52px;bottom:6px;margin:0;font-size:11px;line-height:1.35;color:#3a444f;background:rgba(255,255,255,.78);border-radius:8px;padding:2px 6px;width:fit-content;pointer-events:none}
+:root[data-theme=dark] .illus{color:#c3ccd8;background:rgba(20,24,30,.72)}
 .viewer .full{position:absolute;right:8px;top:8px;width:42px;height:42px;padding:0;font-size:19px}
 .viewer.max .full{top:calc(env(safe-area-inset-top) + 8px)}
 .zoom{position:absolute;right:8px;top:56px;display:flex;flex-direction:column;gap:6px}
@@ -164,5 +164,5 @@ table.cmp .sil{max-width:110px}
 #xpanel{margin-top:8px}
 .viewer{scroll-margin-top:calc(var(--toph) + env(safe-area-inset-top))}
 .stage.night{background:radial-gradient(ellipse at 50% 40%,#55617a 0%,#1b2130 100%)}
-.stage.night~.illus,.stage.night+.illus{color:#e6ebf3}
+.stage.night~.illus,.stage.night+.illus{color:#e6ebf3;background:rgba(20,24,30,.72)}
 input[type=checkbox]{min-height:0;width:20px;height:20px;padding:0;margin:0;accent-color:var(--accent)}

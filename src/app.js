@@ -34,22 +34,21 @@ const silCache = {};
 const HUES = ['#c23b2e', '#1f6fb2', '#2e8b57', '#d98a00', '#5b5f97', '#1d7f86', '#8a3b6b', '#44546a'];
 const hue = id => HUES[[...id].reduce((a, c) => a + c.charCodeAt(0), 0) % HUES.length];
 function silhouette(c, color) {
-  const key = c.body;
-  if (!silCache[key]) {
-    const p = Car3D.PROFILES[key], [L, W, H, wb, R] = p.size, sx = 200 / 5.5, x0 = (200 - L * sx) / 2, gy = 78;
+  if (!silCache[c.id]) {
+    const {prof: p, design: d} = Car3D.shapeFor(shapeSpec(c)), [L, W, H, wb, R] = p.size, sx = 200 / 5.5, x0 = (200 - L * sx) / 2, gy = 78;
     const X = u => (x0 + u * L * sx).toFixed(1), Y = v => (gy - v * sx).toFixed(1);
     const fx = L - (L - wb) * p.fo, rx = fx - wb;
     let top = '', bot = '';
     for (let i = 0; i <= 60; i++) { const u = i / 60; top += (i ? 'L' : 'M') + X(u) + ' ' + Y(p.top(u) * H); }
-    for (let i = 60; i >= 0; i--) { const u = i / 60, x = u * L; let y = p.clear; for (const xc of [rx, fx]) { const d = Math.abs(x - xc), ra = R + .07; if (d < ra) y = Math.max(y, R + Math.sqrt(ra * ra - d * d)); } bot += 'L' + X(u) + ' ' + Y(Math.min(y, p.top(u) * H - .05)); }
+    for (let i = 60; i >= 0; i--) { const u = i / 60, x = u * L; let y = p.clear; for (const xc of [rx, fx]) { const dx = Math.abs(x - xc), ra = R + .07; if (dx < ra) y = Math.max(y, R + Math.sqrt(ra * ra - dx * dx)); } bot += 'L' + X(u) + ' ' + Y(Math.min(y, p.top(u) * H - .05)); }
     let glass = '';
-    const a = p.win0, b = p.ws1 - .03;
-    if (b > a && !p.open) { for (let i = 0; i <= 30; i++) { const u = a + (b - a) * i / 30; glass += (i ? 'L' : 'M') + X(u) + ' ' + Y(Math.max(p.belt(u) * H, p.top(u) * H - .09)); } for (let i = 30; i >= 0; i--) { const u = a + (b - a) * i / 30; glass += 'L' + X(u) + ' ' + Y(Math.min(p.belt(u) * H + .03, p.top(u) * H - .09)); } glass += 'Z'; }
-    const wheels = [rx, fx].map(x => `<circle cx="${X(x / L)}" cy="${Y(R)}" r="${(R * sx).toFixed(1)}" fill="#1c1d20"/><circle cx="${X(x / L)}" cy="${Y(R)}" r="${(R * sx * .55).toFixed(1)}" fill="#c9ced4"/>`).join('');
-    silCache[key] = {body: top + bot + 'Z', glass, wheels};
+    if (!p.open && d.win) glass = d.win.map(([u, b], i) => (i ? 'L' : 'M') + X(u) + ' ' + Y(Math.min(b, p.top(u) - .058) * H)).join('') + 'Z';
+    else if (!p.open && p.ws1 - .03 > p.win0) { const a = p.win0, b = p.ws1 - .03; for (let i = 0; i <= 30; i++) { const u = a + (b - a) * i / 30; glass += (i ? 'L' : 'M') + X(u) + ' ' + Y(Math.max(p.belt(u) * H, p.top(u) * H - .09)); } for (let i = 30; i >= 0; i--) { const u = a + (b - a) * i / 30; glass += 'L' + X(u) + ' ' + Y(Math.min(p.belt(u) * H + .03, p.top(u) * H - .09)); } glass += 'Z'; }
+    const wheels = [rx, fx].map(x => `<circle cx="${X(x / L)}" cy="${Y(R)}" r="${(R * sx).toFixed(1)}" fill="#1c1d20"/><circle cx="${X(x / L)}" cy="${Y(R)}" r="${(R * sx * .62).toFixed(1)}" fill="#c9ced4"/><circle cx="${X(x / L)}" cy="${Y(R)}" r="${(R * sx * .16).toFixed(1)}" fill="#4a4f55"/>`).join('');
+    silCache[c.id] = {body: top + bot + 'Z', glass, wheels, paint: d.paint};
   }
-  const s = silCache[key];
-  return `<svg class="sil" viewBox="0 0 200 84" aria-hidden="true"><ellipse cx="100" cy="79" rx="86" ry="3.5" fill="#000" opacity=".1"/><path d="${s.body}" fill="${color || hue(c.id)}"/>${s.glass ? `<path d="${s.glass}" fill="#d9eefb" opacity=".9"/>` : ''}${s.wheels}</svg>`;
+  const s = silCache[c.id];
+  return `<svg class="sil" viewBox="0 0 200 84" aria-hidden="true"><ellipse cx="100" cy="79" rx="86" ry="3.5" fill="#000" opacity=".1"/><path d="${s.body}" fill="${color || s.paint || hue(c.id)}" stroke="#00000030" stroke-width=".6"/>${s.glass ? `<path d="${s.glass}" fill="#d9eefb" stroke="#20242a" stroke-width=".9" opacity=".95"/>` : ''}${s.wheels}</svg>`;
 }
 
 /* ---------- saved ---------- */
@@ -66,8 +65,11 @@ const ytSearch = c => 'https://www.youtube.com/results?search_query=' + encodeUR
 /* ---------- the 3D viewer (one WebGL context, moved between pages) ---------- */
 let viewer = null, viewerError = false;
 const PAINTS = [['#c23b2e', 'Red', '红'], ['#1f4e9c', 'Blue', '蓝'], ['#f4f4f1', 'White', '白'], ['#b9bec4', 'Silver', '银'], ['#121316', 'Black', '黑'], ['#1f6b4a', 'Green', '绿'], ['#e5b000', 'Yellow', '黄'], ['#e06a1b', 'Orange', '橙'], ['#7b4aa8', 'Purple', '紫'], ['#8fc3e0', 'Sky', '天蓝']];
+/* which era's styling to draw: today's if still on sale, the early look for a long-gone classic */
+const eraOf = c => !c.y0 ? undefined : !c.y1 ? 2026 : c.y0 < 1965 && c.y1 - c.y0 > 20 ? c.y0 + 8 : c.y1;
+const shapeSpec = c => ({id: c.id, brand: c.b, body: c.body, pt: c.pt, year: c.y0, end: eraOf(c)});
 function carSpec(c, paint) {
-  return {body: c.body, pt: c.pt, drive: c.drive, L: c.dim?.[0], W: c.dim?.[1], H: c.dim?.[2], cyl: c.cyl, vee: c.vee, doorStyle: c.door, year: c.y0, rhd: store.get('rhd', true), paint: paint || hue(c.id)};
+  return {...shapeSpec(c), body: c.body, pt: c.pt, drive: c.drive, L: c.dim?.[0], W: c.dim?.[1], H: c.dim?.[2], cyl: c.cyl, vee: c.vee, doorStyle: c.door, year: c.y0, rhd: store.get('rhd', true), paint: paint || Car3D.shapeFor(shapeSpec(c)).design.paint || hue(c.id)};
 }
 function getViewer(host, c, opts) {
   if (viewerError) return null;
@@ -98,7 +100,7 @@ const PARTS = {
 function viewerHTML(c) {
   return `<div class="viewer" id="viewer">
     <div class="stage" id="stage"></div>
-    <p class="illus">${T('Illustration: our own body-type model, not this car’s real shape', '示意图：本应用按车身类型原创建模，并非该车真实外形')}${c.dim ? T(' (sized from sourced dimensions)', '（按有出处的尺寸缩放）') : ''}</p>
+    <p class="illus">${Car3D.shapeFor(shapeSpec(c)).design.brandModel ? T('Illustration drawn to look like the real design, not an exact copy', '插图：仿照实车外形绘制，并非精确复制') : T('Illustration: body-type shape with a brand-style face, not an exact copy', '示意图：按车身类型与品牌风格绘制，并非精确复制')}${c.dim ? T(' (sized from sourced dimensions)', '（按有出处的尺寸缩放）') : ''}</p>
     <button type="button" class="full" id="vFull" aria-label="${T('Full screen', '全屏')}">⛶</button>
     <div class="zoom"><button type="button" id="vIn" aria-label="${T('Zoom in', '放大')}">＋</button><button type="button" id="vOut" aria-label="${T('Zoom out', '缩小')}">－</button></div>
     <div class="dpad" id="dpad" hidden><button type="button" data-w="1,0" aria-label="${T('Walk forward', '前进')}">▲</button><button type="button" data-w="0,-1" aria-label="${T('Step left', '左移')}">◀</button><button type="button" id="vCrouch" aria-label="${T('Crouch or stand', '蹲下或站起')}">⇅</button><button type="button" data-w="0,1" aria-label="${T('Step right', '右移')}">▶</button><button type="button" data-w="-1,0" aria-label="${T('Walk back', '后退')}">▼</button></div>
@@ -221,7 +223,7 @@ function pageHome() {
   view.innerHTML = `<div class="wrap">
     <h1>${T('Discover the world’s cars', '探索世界名车')}</h1>
     <p class="lead muted">${T(`${CARS.length} models from ${Object.keys(BR).length} brands, with 3D views you can walk around and sit inside.`, `${Object.keys(BR).length} 个品牌、${CARS.length} 款车型，3D 视角可绕车走动、坐进车内。`)}</p>
-    <div class="herocard card"><div class="stage hero3d" id="hero"></div><div class="herofoot"><div><span class="kicker">${T('Car of the day', '今日车型')}</span><b>${esc(cname(c))}</b><span class="muted small">${esc(years(c))} · ${esc(brandName(c.b))}</span></div><a class="btn" href="#/car/${c.id}">${T('Explore', '进入')}</a></div><p class="small muted illus2">${T('Illustration, not the car’s real shape', '示意图，并非真实外形')}</p></div>
+    <div class="herocard card"><div class="stage hero3d" id="hero"></div><div class="herofoot"><div><span class="kicker">${T('Car of the day', '今日车型')}</span><b>${esc(cname(c))}</b><span class="muted small">${esc(years(c))} · ${esc(brandName(c.b))}</span></div><a class="btn" href="#/car/${c.id}">${T('Explore', '进入')}</a></div><p class="small muted illus2">${T('Illustration, not an exact copy', '示意图，并非精确复制')}</p></div>
     <h2>${T('By country', '按国家')}</h2>
     <div class="grid tight">${countries.map(k => `<a class="card tile" href="#/browse/co=${k}"><i>${flagE(k)}</i><b>${esc(coName(k))}</b><span class="muted small">${CARS.filter(x => BR[x.b].c === k).length} ${T('models', '款')}</span></a>`).join('')}</div>
     <h2>${T('By body type', '按车身类型')}</h2>

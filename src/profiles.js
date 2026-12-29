@@ -14,7 +14,7 @@ const curve = pts => u => {
 };
 const base = {round: .72, taper: .16, tumble: .7, fo: .46, clear: .16, doors: 4, tail: 'gate'};
 const mk = o => {
-  const p = {...base, ...o};
+  const p = {...base, ...o, raw: o};
   p.top = curve(o.top); p.belt = curve(o.belt); p.side = o.top; p.beltPts = o.belt;
   if (p.hood1 == null) p.hood1 = .95;
   if (p.boot1 == null) p.boot1 = p.rw0 != null ? p.rw0 - .01 : .16;
@@ -43,4 +43,14 @@ export const PROFILES = {
   mv: mk({size: [2.95, 1.5, 1.6, 2.0, .28], doors: 2, tumble: .76, round: .7, top: [[0, .62], [.03, .85], [.16, .99], [.45, 1], [.6, .96], [.8, .62], [.93, .55], [1, .38]], belt: [[0, .62], [.6, .6], [1, .5]], rw0: .02, rw1: .12, ws0: .62, ws1: .8, aX: .76, bX: .4, cX: .4, win0: .12}),
   vin: mk({size: [3.6, 1.62, 1.85, 2.55, .38], doors: 2, tail: 'boot', vintage: true, open: [.2, .56], round: .9, taper: .06, clear: .42, top: [[0, .55], [.04, .66], [.2, .68], [.56, .68], [.64, .66], [.9, .64], [1, .6]], belt: [[0, .68], [.5, .69], [1, .6]], ws0: .57, ws1: .57, aX: .53, bX: .3, cX: .3, boot1: .18, win0: .9, fo: .34})
 };
-export function profileFor(spec) { return PROFILES[spec.body] || PROFILES.sd; }
+const KEYS = ['size', 'top', 'belt', 'rw0', 'rw1', 'ws0', 'ws1', 'aX', 'bX', 'cX', 'win0', 'gate1', 'boot1', 'hood1', 'fo', 'clear', 'round', 'taper', 'tumble', 'doors', 'spare', 'wing', 'roofRack', 'open', 'tail'];
+/* the body-type shape, with a car's own lines laid over it */
+export function profileFor(spec, design = {}) {
+  const basic = PROFILES[spec.body] || PROFILES.sd;
+  const own = Object.fromEntries(KEYS.filter(k => design[k] !== undefined).map(k => [k, design[k]]));
+  if (!Object.keys(own).length) return basic;
+  const merged = {...basic.raw, ...own};
+  if (own.rw0 !== undefined) for (const k of ['boot1', 'gate1', 'win0']) if (own[k] === undefined) delete merged[k];
+  if (own.bX !== undefined && own.cX === undefined) delete merged.cX;
+  return mk(merged);
+}
