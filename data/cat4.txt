@@ -1,0 +1,109 @@
+@volvo|Volvo|沃尔沃|SE|1927|Swedish safety pioneer (three-point seat belt, 1959); Geely-owned since 2010.|瑞典安全先驱（1959 三点式安全带），2010 年起属吉利。
+pv444|Volvo PV444|PV444|1944|1965|sd|p|FR|Volvo's first small car and export success.|首款小车与出口成功之作。|Sturdy|结实||
+p1800|Volvo P1800|P1800|1961|1973|cp|p|FR|The stylish coupé from TV's The Saint; one famously passed 3 million miles.|《圣徒》剧中轿跑，有一台行驶逾 300 万英里。|Durability and looks|耐久好看||
+v240|Volvo 240|240|1974|1993|wg|p|FR|The boxy, safe wagon that lasts and lasts.|方正安全、耐用旅行车。|Safety, longevity|安全长寿|Rust in wheel arches|轮拱生锈
+v70|Volvo V70|V70|1996|2016|wg|d|FF|Volvo's family estate.|家庭旅行车。|Space and seats|空间座椅||
+xc90|Volvo XC90|XC90|2002||suv|ph|F4|A seven-seat safety-first SUV.|安全优先的七座 SUV。|Safety|安全|Early Geartronic on some|部分早期变速箱
+xc40|Volvo XC40|XC40|2017||cx|h|FF|Volvo's compact SUV, European Car of the Year 2018.|紧凑 SUV，2018 欧洲年度车。|Design|设计||
+ex30|Volvo EX30|EX30|2023||cx|e|ER|Volvo's small electric SUV.|小型电动 SUV。|Quick, compact|快而小|Software and a battery recall|软件与电池召回
+@saab|Saab|萨博|SE|1945|Aircraft maker turned car maker; turbo pioneer, ended in the 2010s.|飞机厂转造车，涡轮先锋，2010 年代停产。
+saab900|Saab 900|900|1978|1998|hb|p|FF|Aircraft-inspired curved windscreen and turbo power.|航空风格弧形风挡与涡轮。|Character|个性|Gearbox on early cars|早期变速箱
+saab99|Saab 99 Turbo|99 Turbo|1978|1980|sd|p|FF|One of the first turbo cars for everyday use.|最早的日常涡轮车之一。|Pioneer|先驱|Turbo lag|涡轮迟滞|Saab 99
+@koenigsegg|Koenigsegg|柯尼塞格|SE|1994|Christian von Koenigsegg's tiny firm building record-breaking hypercars.|创办人带领的小厂，屡破纪录的超跑。
+cc8s|Koenigsegg CC8S|CC8S|2002|2003|sc|p|MR|The first Koenigsegg road car.|首款公路车。|Rare|稀有||
+jesko|Koenigsegg Jesko|Jesko|2021||sc|p|MR|A high-downforce twin-turbo V8 hypercar.|高下压力双涡轮超跑。|Extreme|极致|Very limited|极限量
+gemera|Koenigsegg Gemera|Gemera|2024||sc|ph|M4|A four-seat hybrid megacar.|四座混动超级车。|Four seats|四座超跑||
+@hyundai|Hyundai|现代|KR|1967|Korea's largest carmaker; grew from assembling Fords to global leader.|韩国最大车企，从组装福特到全球巨头。
+pony|Hyundai Pony|Pony|1975|1994|hb|p|FR|Korea's first mass-produced own model, styled by Giugiaro.|韩国首款自主量产车，乔治亚罗设计。|Historic|历史意义||
+elantra|Hyundai Elantra|伊兰特|1990||sd|h|FF|A global compact sedan.|全球紧凑轿车。|Value and warranty|超值保修||
+sonata|Hyundai Sonata|索纳塔|1985||sd|h|FF|Hyundai's mid-size sedan.|中型轿车。|Equipment|配备|Theta II engine recalls (some years)|部分年份 Theta II 引擎召回
+santafe|Hyundai Santa Fe|胜达|2000||suv|h|F4|Hyundai's family SUV; the 2023 model is boxy.|家庭 SUV，2023 款方正造型。|Space|空间||
+tucson|Hyundai Tucson|途胜|2004||suv|h|F4|A best-selling compact SUV.|畅销紧凑 SUV。|Design|设计||
+i30|Hyundai i30|i30|2007||hb|p|FF|A European-focused hatch with a hot N version.|面向欧洲的掀背车，有 N 性能版。|Well rounded|均衡||
+kona|Hyundai Kona|Kona|2017||cx|e|EF|Small crossover with popular electric version.|小型跨界，电动版受欢迎。|Range|续航|Battery fire recall (early EV)|早期电动版电池召回
+ioniq5|Hyundai Ioniq 5|Ioniq 5|2021||cx|e|E4|A retro-pixel EV with 800 V fast charging.|像素复古 800 伏快充电动车。|Charging, space|快充、空间|Charging-control unit recall|充电控制单元召回
+staria|Hyundai Staria|Staria|2021||mpv|d|FF|A futuristic large MPV.|未来感大型 MPV。|Space|空间||
+@kia|Kia|起亚|KR|1944|Began making bicycle parts; part of Hyundai Motor Group since 1998.|起家于自行车零件，1998 年起属现代集团。
+pride|Kia Pride|Pride|1986|2000|hb|p|FF|A Mazda-designed small car built in Korea.|马自达设计、韩国生产的小车。|Cheap|便宜||
+sportage|Kia Sportage|狮跑|1993||suv|h|F4|Kia's compact SUV.|紧凑 SUV。|Warranty and value|保修超值||
+carnival|Kia Carnival|嘉华|1998||mpv|d|FF|A large sliding-door MPV.|滑门大型 MPV。|Space|超大空间||
+picanto|Kia Picanto|Picanto|2004||hb|p|FF|A small city car.|小型城市车。|Frugal|省油||
+stinger|Kia Stinger|Stinger|2017|2023|lb|p|FR|A rear-drive sports liftback.|后驱运动掀背。|Fun|好开||
+ev6|Kia EV6|EV6|2021||cx|e|E4|An 800 V electric crossover, European Car of the Year 2022.|800 伏电动跨界，2022 欧洲年度车。|Fast charging|快充|Charging-unit recall|充电单元召回
+@genesis|Genesis|捷尼赛思|KR|2015|Hyundai's luxury brand.|现代豪华品牌。
+g80|Genesis G80|G80|2016||sd|p|FR|A Korean luxury sedan.|韩国豪华轿车。|Value luxury|超值豪华||
+gv80|Genesis GV80|GV80|2020||suv|p|F4|Genesis's first SUV.|首款 SUV。|Cabin|内装||
+@byd|BYD|比亚迪|CN|1995|Started as a battery maker; now one of the world's largest makers of electric and plug-in cars.|以电池起家，现为全球最大新能源车企之一。
+f3|BYD F3|F3|2005|2021|sd|p|FF|BYD's early petrol best-seller.|早期燃油热销车。|Cheap|便宜||
+qin|BYD Qin|秦|2012||sd|ph|FF|A mainstream plug-in hybrid sedan.|主流插混轿车。|Low running cost|用车便宜||
+han|BYD Han|汉|2020||sd|e|E4|BYD's flagship sedan with Blade battery.|刀片电池旗舰轿车。|Range, luxury|续航豪华||
+tang|BYD Tang|唐|2015||suv|ph|F4|A three-row plug-in or electric SUV.|三排插混/电动 SUV。|Power|动力强||
+atto3|BYD Atto 3|元 PLUS Atto 3|2022||cx|e|EF|A global electric crossover with a playful cabin.|风格活泼的全球电动跨界。|Value, LFP battery|性价比、铁锂电池|Infotainment niggles|车机小毛病
+dolphin|BYD Dolphin|海豚|2021||hb|e|EF|An affordable small electric hatch.|平价小型电动车。|Space and price|空间价格||
+seal|BYD Seal|海豹|2022||sd|e|E4|A sleek electric sports sedan.|流线电动运动轿车。|Speed for price|性价比性能||
+seagull|BYD Seagull|海鸥|2023||hb|e|EF|A very low-priced city EV.|超平价城市电动车。|Price|价格||
+yangwangu8|Yangwang U8|仰望 U8|2023||box|ph|E4|BYD's luxury off-roader with four motors; can turn on the spot.|四电机豪华越野，可原地掉头。|Tech tricks|黑科技|Very heavy|很重
+@geely|Geely|吉利|CN|1986|Began with refrigerator parts; now owns Volvo, Lotus and shares in Proton and Smart.|从冰箱零件起家，现拥有沃尔沃、路特斯，并参股普腾与 Smart。
+emgrand|Geely Emgrand|帝豪|2009||sd|p|FF|Geely's long-running family sedan.|长青家轿。|Value|超值||
+boyue|Geely Boyue|博越|2016||suv|p|FF|The SUV that became the Proton X70.|普腾 X70 的原型。|Equipment|配备||
+zeekr001|Zeekr 001|极氪 001|2021||lb|e|E4|A long, fast electric shooting brake.|长身猎装电动车。|Performance|性能|Software changes|软件变动
+galaxye5|Geely Galaxy E5|银河 E5|2024||suv|e|EF|An electric SUV shared with the Proton e.MAS 7.|与普腾 e.MAS 7 同源。|Value|超值||
+@wuling|Wuling|五菱|CN|1958|Liuzhou maker of minivans and tiny EVs, partner in SAIC-GM-Wuling.|柳州面包车与微型电动车厂，上汽通用五菱合资。
+sunshine|Wuling Sunshine|五菱之光|2002||van|p|FR|China's legendary small work van.|中国传奇小面包。|Carries anything|能装|Basic safety|安全简陋
+wulingmini|Wuling Hongguang Mini EV|宏光 MINI EV|2020||mv|e|ER|A tiny, cheap EV that became a sensation in China.|风靡中国的平价微型电动车。|Price, parking|便宜好停|Very basic crash protection|防撞很基本
+airev|Wuling Air EV|Air EV|2022||mv|e|ER|A tiny two-door EV sold in Southeast Asia.|东南亚销售的迷你双门电动车。|Compact|小巧||
+@xiaomi|Xiaomi Auto|小米汽车|CN|2021|The phone maker's car arm; first car delivered in 2024.|手机厂商造车，首车 2024 年交付。
+su7|Xiaomi SU7|SU7|2024||sd|e|E4|An electric sports sedan that drew huge orders.|订单火爆的电动运动轿车。|Tech and pace|科技与性能|A 2025 recall over driver-assist software|2025 年辅助驾驶软件召回
+yu7|Xiaomi YU7|YU7|2025||suv|e|E4|Xiaomi's electric SUV.|小米电动 SUV。|Range|续航||
+@nio|NIO|蔚来|CN|2014|Premium EV maker known for battery-swap stations.|以换电站著称的高端电动车。
+et7|NIO ET7|ET7|2022||sd|e|E4|A flagship electric sedan with battery swapping.|可换电旗舰轿车。|Battery swap|换电||
+es8|NIO ES8|ES8|2018||suv|e|E4|NIO's first mass model, a large SUV.|首款量产大型 SUV。|Space|空间||
+@xpeng|XPeng|小鹏|CN|2014|EV maker focused on driver-assistance software.|专注智能驾驶的电动车企。
+p7|XPeng P7|P7|2020||sd|e|ER|A sleek electric sedan.|流线电动轿车。|Smart features|智能||
+g6|XPeng G6|G6|2023||cx|e|ER|A coupé-SUV with 800 V charging.|800 伏快充轿跑 SUV。|Fast charging|快充||
+@liauto|Li Auto|理想汽车|CN|2015|Family SUVs with range-extender power.|以增程式家庭 SUV 见长。
+lil9|Li Auto L9|理想 L9|2022||suv|ph|E4|A large six-seat range-extended SUV.|六座增程大型 SUV。|Long range, comfort|长续航舒适|Heavy|车重
+@chery|Chery|奇瑞|CN|1997|Wuhu carmaker and one of China's biggest exporters.|芜湖车企，中国出口大户。
+qq|Chery QQ|QQ|2003|2015|hb|p|FF|A famously cheap city car.|著名平价小车。|Cheap|便宜|Light build|车身轻薄
+tiggo8|Chery Tiggo 8|瑞虎 8|2018||suv|ph|FF|A seven-seat value SUV.|七座超值 SUV。|Equipment|配备||
+omoda5|Omoda 5|欧萌达 5|2022||cx|p|FF|A sharp-styled export crossover.|造型锐利的出口跨界车。|Price|价格||
+@gwm|Great Wall (GWM)|长城汽车|CN|1984|China's pickup and SUV specialist (Haval, Tank, Ora).|中国皮卡与 SUV 专家（哈弗、坦克、欧拉）。
+h6|Haval H6|哈弗 H6|2011||suv|h|FF|For years China's best-selling SUV.|多年中国销冠 SUV。|Value|超值||
+tank300|Tank 300|坦克 300|2020||box|p|F4|A retro-boxy off-roader.|复古方盒越野车。|Off-road|越野|Thirsty|耗油
+oracat|Ora Good Cat|欧拉好猫|2020||hb|e|EF|A retro-round electric hatch.|复古圆润电动车。|Cute design|可爱|Small boot|尾箱小
+@tata|Tata|塔塔|IN|1945|India's industrial group; owns Jaguar Land Rover since 2008.|印度工业集团，2008 年起拥有捷豹路虎。
+indica|Tata Indica|Indica|1998|2018|hb|d|FF|India's first fully home-grown passenger car.|印度首款完全自研乘用车。|Diesel economy|柴油省油||
+nano|Tata Nano|Nano|2008|2018|mv|p|RR|Aimed to be the world's cheapest car.|目标是世界最便宜汽车。|Price|价格|Image problem, early fires|形象不佳、早期起火
+nexon|Tata Nexon|Nexon|2017||cx|e|FF|A safe small SUV with an electric version.|高安全小型 SUV，有电动版。|Crash rating|碰撞成绩||
+@mahindra|Mahindra|马恒达|IN|1945|Started by assembling Jeeps in India.|以组装吉普起家。
+thar|Mahindra Thar|Thar|2010||box|d|F4|A Jeep-style off-roader and lifestyle icon.|吉普风越野生活车。|Off-road|越野|Small boot|尾箱小
+scorpio|Mahindra Scorpio|Scorpio|2002||suv|d|FR|A tough body-on-frame SUV.|硬朗非承载 SUV。|Rugged|耐用||
+@maruti|Maruti Suzuki|马鲁蒂铃木|IN|1981|The Suzuki venture that put India on wheels.|铃木合资，让印度开上车。
+m800|Maruti 800|Maruti 800|1983|2014|hb|p|FF|India's people's car for three decades.|三十年的印度国民车。|Affordable|平价|Very basic|简陋
+@skoda|Škoda|斯柯达|CZ|1895|Czech maker from bicycles to cars; part of VW Group since 1991.|捷克车厂，从自行车到汽车，1991 年起属大众。
+s110r|Škoda 110 R|110 R|1970|1980|cp|p|RR|A rear-engined coupé from Czechoslovakia.|捷克斯洛伐克后置轿跑。|Charm|别致||
+felicia|Škoda Felicia|Felicia|1994|2001|hb|p|FF|The first model of the VW era.|大众时代首款车。|Simple|简单||
+octavia|Škoda Octavia|明锐 Octavia|1996||lb|d|FF|A huge-booted family liftback.|超大尾箱家用车。|Boot space|尾箱超大||
+enyaq|Škoda Enyaq|Enyaq|2020||suv|e|ER|Škoda's electric SUV.|电动 SUV。|Space|空间||
+@tatra|Tatra|太脱拉|CZ|1850|Pioneer of streamlined rear-engined cars and tough trucks.|流线后置车与越野卡车先驱。
+t87|Tatra 87|T87|1936|1950|sd|p|RR|A streamlined air-cooled V8 with a rear fin.|尾鳍流线风冷 V8。|Aerodynamics|空气动力|Tricky handling|操控敏感
+@seat|SEAT|西雅特|ES|1950|Spain's national carmaker, now in VW Group.|西班牙国民车厂，现属大众。
+seat600|SEAT 600|SEAT 600|1957|1973|bug|p|RR|The little car that motorised Spain.|让西班牙开上车的小车。|Affordable|平价||
+ibiza|SEAT Ibiza|Ibiza|1984||hb|p|FF|SEAT's best-known hatchback.|最知名掀背车。|Sporty|运动||
+@dacia|Dacia|达契亚|RO|1966|Romanian maker, Renault-owned since 1999, known for low prices.|罗马尼亚车厂，1999 年起属雷诺，以平价著称。
+logan|Dacia Logan|Logan|2004||sd|p|FF|A no-frills, very affordable sedan.|极简平价轿车。|Value|超值|Basic trim|内装简陋
+duster|Dacia Duster|Duster|2010||suv|p|F4|A budget SUV that sells in huge numbers.|热销平价 SUV。|Price and toughness|价格耐用|Crash score low in some tests|部分碰撞成绩低
+@lada|Lada|拉达|RU|1970|AvtoVAZ's brand, born from a Fiat licence.|伏尔加汽车厂品牌，源自菲亚特授权。
+vaz2101|Lada VAZ-2101|拉达 2101|1970|1988|sd|p|FR|A Fiat 124 toughened for Soviet roads.|为苏联路况强化的菲亚特 124。|Simple repair|好修|Poor quality control|品控差
+niva|Lada Niva|尼瓦 Niva|1977||box|p|F4|A small, sturdy 4x4 still sold decades later.|经久不衰的小型四驱。|Off-road|越野|Noisy, basic|吵、简陋
+@gaz|GAZ|嘎斯|RU|1932|Gorky plant that built Soviet cars and trucks.|高尔基汽车厂。
+volga|GAZ-21 Volga|伏尔加|1956|1970|sd|p|FR|The Soviet executive sedan.|苏联干部轿车。|Sturdy|结实|Heavy|笨重
+@holden|Holden|霍顿|AU|1856|Australia's home brand; local production ended in 2017 and the name in 2020.|澳洲国民品牌，2017 停产、2020 结束。
+fx|Holden 48-215 (FX)|霍顿 48-215|1948|1953|sd|p|FR|Australia's first mass-produced car.|澳洲首款量产车。|Historic|历史||
+commodore|Holden Commodore|Commodore|1978|2020|sd|p|FR|Australia's family and V8 favourite.|澳洲家用与 V8 最爱。|V8 versions|V8||
+monaro|Holden Monaro|Monaro|1968|2005|cp|p|FR|A classic Aussie muscle coupé.|经典澳式肌肉车。|Muscle|肌肉||
+@vinfast|VinFast|VinFast|VN|2017|Vietnam's first global car brand, switched to all-electric.|越南首个全球汽车品牌，转型纯电。
+vf8|VinFast VF 8|VF 8|2022||suv|e|E4|An electric SUV styled by Pininfarina.|宾尼法利纳设计电动 SUV。|Styling|造型|Early software complaints|早期软件投诉
+vf3|VinFast VF 3|VF 3|2024||mv|e|ER|A tiny, boxy, low-priced EV.|方正平价迷你电动车。|Price|价格||
+@rimac|Rimac|Rimac|HR|2009|Croatian electric hypercar and technology company.|克罗地亚电动超跑与科技公司。
+nevera|Rimac Nevera|Nevera|2021||sc|e|E4|A four-motor electric hypercar that set acceleration records.|四电机电动超跑，破加速纪录。|Acceleration|加速|Very limited|极限量

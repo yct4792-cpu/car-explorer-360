@@ -1,0 +1,113 @@
+@perodua|Perodua|第二国产车 Perodua|MY|1993|Malaysia's second national carmaker, set up with Daihatsu as a partner. Its small, frugal cars made it the country's best-selling brand.|马来西亚第二国产车品牌，与大发合作成立。靠省油小车成为全国销量第一。
+kancil|Perodua Kancil|鹿鹿车 Kancil|1994|2009|hb|p|FF|Perodua's first car, a tiny hatch based on a Daihatsu Mira, gave many Malaysians their first new car.|第二国产车首款车型，以大发 Mira 为基础，让许多马来西亚人拥有第一辆新车。|Cheap to run and easy to park|养车便宜、好停车|Age, rust and thin crash protection|车龄大、生锈、防撞弱
+rusa|Perodua Rusa|Rusa|1996|2007|van|p|FR|A small box-shaped van-wagon for families and small traders.|方正小型厢式车，服务家庭与小商家。|Roomy for its size|空间大||
+kembara|Perodua Kembara|Kembara|1998|2007|suv|p|F4|Malaysia's compact 4WD, related to the Daihatsu Terios.|与大发 Terios 同源的小型四驱车。|Light and able to go off the tarmac|轻巧、能走烂路|Narrow and noisy|车身窄、噪音大
+kenari|Perodua Kenari|Kenari|2000|2009|hb|p|FF|A tall-roofed city car based on the Daihatsu Move.|以大发 Move 为基础的高顶城市车。|Easy entry and tall cabin|上下车方便、头部空间大||
+kelisa|Perodua Kelisa|Kelisa|2001|2007|hb|p|FF|A rounded 1.0-litre hatch based on the Daihatsu Mira, popular with young drivers.|以大发 Mira 为基础的圆润 1.0 掀背车，很受年轻人欢迎。|Nippy and economical|灵活省油|Basic safety equipment|安全配备简单
+myvi|Perodua Myvi|Myvi|2005||hb|p|FF|Malaysia's favourite hatchback. Each generation grew, and the third was styled largely at Perodua.|马来西亚国民掀背车，一代比一代大，第三代主要由第二国产车自行设计。|Space, economy and resale value|空间、省油、保值|Frequent theft target in some reports|部分报道称是偷车目标
+viva|Perodua Viva|Viva|2007|2014|hb|p|FF|The Kancil's successor, with 660, 850 and 1.0-litre engines.|Kancil 的继任者，有 660、850 和 1.0 升引擎。|Very economical|非常省油|Small boot and light build|尾箱小、车身轻薄
+alza|Perodua Alza|Alza|2009||mpv|p|FF|A low-priced seven-seat MPV; the second generation arrived in 2022 on Daihatsu's newer platform.|平价七人座 MPV，第二代于 2022 年改用大发新平台。|Seven seats at a small-car price|小车价格有七座|Third row is tight|第三排较挤
+axia|Perodua Axia|Axia|2014||hb|p|FF|Perodua's entry model, built to be among the most affordable new cars in Malaysia.|第二国产车入门车型，主打全马最便宜新车之一。|Price and fuel economy|价格低、省油|Modest sound insulation|隔音一般
+bezza|Perodua Bezza|Bezza|2016||sd|p|FF|Perodua's first own-developed sedan, with a very large boot for its class.|第二国产车首款自主开发轿车，尾箱在同级中很大。|Huge boot, frugal|尾箱大、省油|Narrow rear for three adults|后排三人较挤
+aruz|Perodua Aruz|Aruz|2019||suv|p|FR|A seven-seat rear-drive SUV related to the Daihatsu Terios.|与大发 Terios 同源的七座后驱 SUV。|Seven seats and ground clearance|七座、离地高|Third row is small|第三排小
+ativa|Perodua Ativa|Ativa|2021||cx|p|FF|A compact turbo crossover on Daihatsu's DNGA platform with advanced driver aids.|大发 DNGA 平台的涡轮小型跨界车，配备驾驶辅助。|Turbo punch and safety aids|涡轮动力、安全配备|Cabin plastics are plain|内装塑料感
+qve|Perodua QV-E|QV-E|2025||hb|e|EF|Perodua's first electric car, sold with a battery-leasing plan.|第二国产车首款纯电动车，配电池租赁方案。|National-brand EV|国产电动车||
+@proton|Proton|普腾 Proton|MY|1983|Malaysia's first national carmaker. It began with Mitsubishi technology, later bought Lotus, and since 2017 Geely has held 49.9%.|马来西亚第一国产车品牌，起步时采用三菱技术，曾收购路特斯，2017 年起吉利持股 49.9%。
+saga|Proton Saga|Saga 赛佳|1985||sd|p|FF|Malaysia's first national car, launched in 1985 on a Mitsubishi Lancer Fiore base and renewed over three main generations.|马来西亚第一款国产车，1985 年以三菱 Lancer Fiore 为基础推出，历经三代。|Affordable, roomy boot|便宜、尾箱大|Older cars: window regulators and interior trim|旧款电动窗、内装易坏|Proton Saga (third generation)
+wira|Proton Wira|Wira 威拉|1993|2009|sd|p|FF|A Lancer-based sedan and hatch that became one of Malaysia's most common cars.|以 Lancer 为基础的轿车及掀背车，曾是大马最常见车型之一。|Easy to repair, tuneable|好修、可改装|Power windows are a famous weak point|电动窗是出名弱点
+satria|Proton Satria|Satria 赛特亚|1994|2015|hb|p|FF|Proton's three-door hatch; the GTi version was tuned with Lotus help.|普腾三门掀背车，GTi 版由路特斯调校。|GTi handling|GTi 操控好|Ageing parts|零件老化
+perdana|Proton Perdana|Perdana|1995|2020|sd|p|FF|Proton's large sedan, used widely as an official car.|普腾大型轿车，常作公务车。|Comfort and space|舒适宽敞|Higher running costs|养车成本高
+waja|Proton Waja|Waja 华嘉|2000|2011|sd|p|FF|Proton's first largely in-house designed car.|普腾首款大部分自主设计的车型。|Solid ride|底盘扎实|Electrical faults reported in early cars|早期有电系问题
+gen2|Proton Gen-2|Gen-2|2004|2012|hb|p|FF|A sleek hatch with Lotus-tuned handling and the first CamPro engine.|流线掀背车，路特斯调校底盘，首用 CamPro 引擎。|Handling|操控佳|Weak low-rev torque in early CamPro|早期 CamPro 低转无力
+savvy|Proton Savvy|Savvy 赛威|2005|2011|hb|p|FF|A small city car using a Renault-sourced 1.2 engine.|采用雷诺 1.2 引擎的小型城市车。|Fuel economy|省油|Automated manual gearbox was criticised|自动化手排箱受批评
+persona|Proton Persona|Persona 佩索纳|2007|2026|sd|p|FF|A compact sedan; the 2016 generation was built on the Iriz base.|紧凑型轿车，2016 年一代以 Iriz 为基础。|Safety rating and space|安全评级、空间|CVT can feel slow|CVT 反应较慢
+exora|Proton Exora|Exora|2009||mpv|p|FF|Proton's seven-seat MPV.|普腾七座 MPV。|Roomy and cheap for seven|七座便宜宽敞|Turbo/CVT upkeep|涡轮与 CVT 需保养
+preve|Proton Prevé|Prevé|2012|2018|sd|p|FF|A compact sedan with an optional turbo engine.|紧凑轿车，可选涡轮引擎。|Chassis and safety|底盘与安全||
+suprimas|Proton Suprima S|Suprima S|2013|2018|hb|p|FF|A turbocharged family hatch.|涡轮增压家庭掀背车。|Sporty drive|驾驶感好||
+iriz|Proton Iriz|Iriz|2014||hb|p|FF|Proton's supermini with standard stability control, a first for its price in Malaysia.|普腾小型掀背车，全系车身稳定控制，同价位领先。|Safety and handling|安全与操控|Fuel use higher than some rivals|油耗略高于对手
+x70|Proton X70|X70|2018||suv|p|FF|The first Proton born from the Geely tie-up, based on the Geely Boyue.|吉利合作后首款车型，以博越为基础。|Equipment and refinement|配备丰富、静|Fuel consumption in traffic|市区油耗偏高
+x50|Proton X50|X50|2020||cx|p|FF|A compact SUV based on the Geely Binyue, a strong seller.|以缤越为基础的小型 SUV，热销车型。|Performance and features|动力与配备|Early delivery waits and software niggles|早期等车久、软件小毛病
+x90|Proton X90|X90|2023||suv|h|FF|Proton's three-row mild-hybrid SUV.|普腾三排座轻混 SUV。|Space|大空间|Heavy|车身重
+s70|Proton S70|S70|2023||sd|p|FF|A mid-size sedan based on the Geely Emgrand, replacing the Prevé.|以帝豪为基础的中型轿车，接替 Prevé。|Strong turbo and price|涡轮有力、价格好||
+emas7|Proton e.MAS 7|e.MAS 7|2024||suv|e|EF|Proton's first electric vehicle, related to the Geely Galaxy E5.|普腾首款纯电动车，与吉利银河 E5 同源。|Space and value|空间与性价比||
+emas5|Proton e.MAS 5|e.MAS 5|2025||hb|e|ER|A small electric hatch related to the Geely Xingyuan.|与吉利星愿同源的小型电动掀背车。|Compact EV|小巧电动车||
+@toyota|Toyota|丰田|JP|1937|Grew from Toyoda Automatic Loom Works. Its lean "Toyota Production System" changed manufacturing, and it has often been the world's largest carmaker.|脱胎于丰田自动织机，创立“丰田生产方式”，常年位居全球销量第一。
+toyoda_aa|Toyota AA|丰田 AA|1936|1943|sd|p|FR|Toyota's first production car, with American-style streamlining.|丰田首款量产轿车，带美式流线造型。|Historic|历史意义||
+corolla|Toyota Corolla|卡罗拉|1966||sd|h|FF|The world's best-selling car nameplate, built for reliability and value over twelve generations.|全球最畅销车名，十二代以可靠耐用著称。|Reliability and resale|可靠保值|Plain to drive|驾驶乐趣一般
+gt2000|Toyota 2000GT|2000GT|1967|1970|sp|p|FR|A hand-built grand tourer, co-developed with Yamaha, that proved Japan could make a world-class sports car.|与雅马哈合作的手工跑车，证明日本能造世界级跑车。|Beauty and rarity|美丽稀有|Extremely rare and costly|极稀有昂贵|Toyota 2000GT
+hilux|Toyota Hilux|海拉克斯|1968||pu|d|F4|A tough pickup trusted in harsh places around the world.|以耐操闻名全球的皮卡。|Durability|耐用|Firm ride when empty|空载偏硬
+celica|Toyota Celica|Celica|1970|2006|cp|p|FF|Toyota's affordable sporty coupé, a rally champion in the 1990s.|平价运动轿跑，90 年代拉力冠军。|Fun and reliable|好玩可靠|Rust on old cars|旧车生锈
+ae86|Toyota AE86|AE86 雪山|1983|1987|cp|p|FR|A light rear-drive Corolla coupé that became a drifting icon.|轻巧后驱卡罗拉轿跑，漂移文化偶像。|Balance|平衡好|Prices now high, rust|现价高、易锈|Toyota AE86
+mr2|Toyota MR2|MR2|1984|2007|sp|p|MR|A cheap mid-engined sports car.|平价中置引擎跑车。|Agile|灵活|Tricky at the limit|极限时难控
+camry|Toyota Camry|凯美瑞|1982||sd|h|FF|A comfortable mid-size sedan, for years America's best-selling car.|舒适中型轿车，多年美国最畅销轿车。|Comfort, longevity|舒适耐久||
+supra|Toyota Supra|Supra 牛魔王|1978||sp|p|FR|Toyota's flagship sports coupé; the A80's 2JZ engine is famous among tuners.|丰田旗舰跑车，A80 的 2JZ 引擎是改装传奇。|Strong engine|引擎强悍|Old A80s are very expensive|A80 二手价极高
+landcruiser|Toyota Land Cruiser|陆地巡洋舰|1951||box|d|F4|Born from a military-style jeep, it became the byword for go-anywhere durability.|源自军用吉普式车辆，成为“哪里都能去”的代名词。|Off-road toughness|越野耐用|Thirsty, theft target|耗油、易被盗
+rav4|Toyota RAV4|RAV4|1994||suv|h|F4|One of the first car-based compact SUVs.|最早的轿车底盘紧凑 SUV 之一。|Practical, hybrid option|实用、有混动||
+prius|Toyota Prius|普锐斯|1997||lb|h|FF|The first mass-produced hybrid car.|全球首款量产混合动力车。|Very low fuel use|超省油|Older battery ageing; catalytic converter theft|旧电池老化、触媒被偷
+yaris|Toyota Yaris|雅力士|1999||hb|h|FF|Toyota's small hatch, European Car of the Year twice.|丰田小型掀背车，两度获欧洲年度车。|City-friendly|适合城市||
+vios|Toyota Vios|威驰 Vios|2003||sd|p|FF|A compact sedan made for Southeast Asia and China.|专为东南亚与中国打造的小型轿车。|Reliable and cheap to keep|可靠好养|Firm ride on older generations|旧款偏硬
+fortuner|Toyota Fortuner|Fortuner|2005||suv|d|F4|A seven-seat SUV built on the Hilux frame.|以 Hilux 车架打造的七座 SUV。|Rugged|硬朗耐用|Ride is truck-like|偏货车感
+avanza|Toyota Avanza|Avanza|2004||mpv|p|FR|A small seven-seater developed with Daihatsu, a Southeast Asian staple.|与大发合作的小型七座车，东南亚主力。|Cheap seven seats|便宜七座|Noisy|噪音大
+alphard|Toyota Alphard|Alphard 埃尔法|2002||mpv|h|FF|A luxury MPV that became the VIP transport of Asia.|豪华 MPV，亚洲的贵宾座驾。|Lounge-like rear seats|后排如沙发|High price|价格高
+gr86|Toyota GR86|GR86|2012||cp|p|FR|A light, simple rear-drive coupé developed with Subaru.|与斯巴鲁合作的轻巧后驱轿跑。|Pure handling|操控纯粹|Modest torque|扭矩一般|Toyota 86
+mirai|Toyota Mirai|Mirai|2014||sd|e|ER|A hydrogen fuel-cell sedan.|氢燃料电池轿车。|Quick refuel, emits water|加氢快、只排水|Very few hydrogen stations|加氢站极少
+bz4x|Toyota bZ4X|bZ4X|2022||suv|e|EF|Toyota's first global battery-electric SUV.|丰田首款全球纯电 SUV。|Toyota build|做工扎实|Early wheel-bolt recall|早期轮毂螺栓召回
+@lexus|Lexus|雷克萨斯|JP|1989|Toyota's luxury brand, launched in the US with a famously quiet sedan.|丰田豪华品牌，在美国以超静轿车打响名号。
+ls400|Lexus LS|LS 400|1989||sd|p|FR|The first Lexus stunned rivals with quietness and build quality.|首款雷克萨斯，以静谧和做工震惊对手。|Refinement|精致静谧||
+lexusrx|Lexus RX|RX|1998||suv|h|F4|The crossover that made soft luxury SUVs popular.|带动豪华跨界 SUV 风潮。|Comfort|舒适||
+lfa|Lexus LFA|LFA|2010|2012|sc|p|FR|A carbon-fibre V10 supercar limited to 500.|限量 500 台的碳纤 V10 超跑。|Engine sound|声浪动人|Very rare|极稀有
+lexuses|Lexus ES|ES|1989||sd|h|FF|A roomy front-drive luxury sedan.|宽敞的前驱豪华轿车。|Quiet, reliable|安静可靠||
+@honda|Honda|本田|JP|1948|Founded by Soichiro Honda, first as a motorcycle maker; car production began in the 1960s with high-revving engines.|本田宗一郎创立，先造摩托车，1960 年代进军汽车，以高转引擎闻名。
+s600|Honda S600|S600|1964|1966|cv|p|FR|A tiny, high-revving roadster, one of Honda's first cars.|超高转小敞篷，本田最早的汽车之一。|Revvy|高转|Rare|稀有
+civic|Honda Civic|思域 Civic|1972||sd|p|FF|A compact car that made Honda's name worldwide, helped by its clean CVCC engine.|让本田享誉世界的紧凑车，CVCC 引擎清洁省油。|Fun, efficient|好开省油||
+civictyper|Honda Civic Type R|Civic Type R|1997||hb|p|FF|The track-bred Civic, known for its big wing and sharp front-drive handling.|赛道版思域，大尾翼与犀利前驱操控。|Handling|操控|Theft and insurance cost|易被盗、保费高
+accord|Honda Accord|雅阁 Accord|1976||sd|h|FF|Honda's family sedan, the first Japanese car built in the United States.|本田家用轿车，首款在美生产的日本车。|Space and reliability|空间可靠||
+prelude|Honda Prelude|Prelude|1978||cp|h|FF|A sporty coupé, early with four-wheel steering; revived in 2025 as a hybrid.|运动轿跑，早期配四轮转向；2025 年以混动复活。|Clever chassis|底盘巧妙||
+city|Honda City|City|1981||sd|h|FF|Started as a tiny tall hatch, now Asia's popular compact sedan.|最初是高顶小掀背，如今是亚洲热门小轿车。|Roomy, efficient|空间大省油|Some recalls for fuel pumps|部分车型油泵召回|Honda City
+nsx|Honda NSX|NSX|1990|2022|sc|p|MR|An aluminium mid-engine supercar developed with input from Ayrton Senna; daily-drivable.|全铝中置超跑，塞纳参与调校，日常也好开。|Usable supercar|实用超跑|Costly parts|零件昂贵
+s2000|Honda S2000|S2000|1999|2009|cv|p|FR|A roadster whose 2.0 engine revs close to 9,000 rpm.|2.0 引擎接近 9000 转的敞篷跑车。|Revs|高转|Snappy handling early on|早期尾部敏感
+crv|Honda CR-V|CR-V|1995||suv|h|F4|A practical compact SUV, one of the world's best sellers.|实用紧凑 SUV，全球畅销。|Space|空间|Oil dilution reports on some 1.5 turbos|部分 1.5T 机油稀释报告
+jazz|Honda Jazz|飞度 Jazz|2001||hb|h|FF|A small hatch with "Magic Seats" thanks to a centrally placed fuel tank.|油箱居中带来百变“魔术座椅”的小车。|Amazing space|空间神奇||
+hrv|Honda HR-V|HR-V|1998||cx|p|FF|A compact crossover with coupé-like lines.|带轿跑线条的小型跨界车。|Versatile|多功能||
+odyssey|Honda Odyssey|Odyssey 奥德赛|1994||mpv|h|FF|A car-like MPV for families.|像轿车一样好开的家庭 MPV。|Comfort|舒适||
+hondae|Honda e|Honda e|2020|2023|hb|e|ER|A retro-styled rear-motor city EV with camera mirrors.|复古后驱城市电动车，电子后视镜。|Design and agility|造型灵活|Short range|续航短
+@nissan|Nissan|日产|JP|1933|One of Japan's oldest carmakers; sold as Datsun abroad for decades. Allied with Renault since 1999.|日本老牌车厂，海外长期以 Datsun 销售，1999 年起与雷诺结盟。
+datsun510|Datsun 510|达特桑 510|1967|1973|sd|p|FR|A sturdy sporty sedan that built Datsun's reputation in the US.|耐用又好开，为达特桑打开美国市场。|Simple and fun|简单好玩|Rust|生锈
+skyline|Nissan Skyline|Skyline 天际线|1957||sd|p|FR|A long-running sports sedan line that gave birth to the GT-R.|长寿运动轿车系列，GT-R 由此诞生。|Heritage|传承||
+skyliner32|Nissan Skyline GT-R (R32)|GT-R R32 战神|1989|1994|cp|p|F4|"Godzilla": twin-turbo, all-wheel drive and dominant in touring-car racing.|“哥斯拉”：双涡轮四驱，称霸房车赛。|Tuning potential|改装潜力|Costly, sought by thieves|昂贵、易被盗|Nissan Skyline GT-R
+z240|Nissan Fairlady Z (240Z)|Fairlady Z|1969|1978|cp|p|FR|A stylish, affordable sports car that sold in huge numbers.|时尚平价跑车，销量惊人。|Looks and value|好看超值|Rust|生锈|Nissan S30
+nissanz|Nissan Z|Z 跑车|2022||cp|p|FR|The latest twin-turbo Z with retro touches.|带复古元素的最新双涡轮 Z。|Power for price|性价比动力||
+gtr|Nissan GT-R|GT-R R35|2007|2025|sp|p|F4|A twin-turbo all-wheel-drive performance car that challenged far pricier supercars.|以双涡轮四驱挑战昂贵超跑。|Speed|极速加速|Heavy, costly servicing|车重、保养贵
+patrol|Nissan Patrol|途乐 Patrol|1951||box|p|F4|A large off-roader popular in deserts.|沙漠地区热门大型越野车。|Tough|耐用|Thirsty|耗油
+serena|Nissan Serena|Serena|1991||mpv|h|FF|A boxy family MPV.|方正家庭 MPV。|Space|空间大||
+leaf|Nissan Leaf|聆风 Leaf|2010||hb|e|EF|The first mass-market electric car of the modern era.|现代首款大众化量产电动车。|Affordable EV|平价电动车|Early batteries age without liquid cooling|早期电池无液冷、衰减
+qashqai|Nissan Qashqai|逍客|2006||cx|p|FF|The car that popularised the crossover in Europe.|在欧洲掀起跨界车热潮。|Easy to live with|好用|CVT complaints|CVT 投诉
+almera|Nissan Almera|Almera|1995||sd|p|FF|A compact budget sedan.|经济型小轿车。|Rear space|后排大|Plain cabin|内装朴素
+navara|Nissan Navara|Navara|1997||pu|d|F4|Nissan's mid-size pickup.|日产中型皮卡。|Workhorse|能干活|Chassis corrosion on some older models|部分旧款车架锈蚀
+@mazda|Mazda|马自达|JP|1920|Based in Hiroshima. Known for the rotary engine, lightweight sports cars and "Jinba ittai" (horse and rider as one).|总部广岛，以转子引擎、轻量跑车和“人马一体”著称。
+cosmo|Mazda Cosmo Sport|Cosmo Sport|1967|1972|sp|p|FR|Mazda's first twin-rotor sports car.|马自达首款双转子跑车。|Rotary pioneer|转子先锋|Very rare|极稀有
+rx7|Mazda RX-7|RX-7|1978|2002|cp|p|FR|A light rotary sports car; the curvy FD is a design icon.|轻巧转子跑车，FD 代曲线经典。|Balance|平衡|Apex seals and heat|转子密封与散热
+mx5|Mazda MX-5|MX-5 Miata|1989||cv|p|FR|Revived the simple roadster and became the best-selling two-seat sports car.|复兴简单敞篷跑车，最畅销双座跑车。|Pure fun|纯粹乐趣|Rust on early cars|早期车生锈|Mazda MX-5 (NA)
+mazda3|Mazda3|马自达 3|2003||hb|p|FF|A stylish compact with upmarket cabin.|设计精致的紧凑车。|Design and drive|设计与操控|Road noise on older models|旧款胎噪
+cx5|Mazda CX-5|CX-5|2012||suv|p|F4|Mazda's best-selling SUV with Skyactiv engineering.|创驰蓝天技术的热销 SUV。|Handling, quality|操控质感||
+787b|Mazda 787B|787B 勒芒赛车|1991|1991|sc|p|MR|The rotary racer that won Le Mans in 1991 (a race car, not sold).|1991 年勒芒冠军转子赛车（非市售）。|History|历史意义||
+@mitsubishi|Mitsubishi|三菱|JP|1970|Mitsubishi Motors grew from the Mitsubishi group's vehicle works; famed for rally cars and 4x4s.|源自三菱集团造车部门，以拉力赛车与四驱闻名。
+pajero|Mitsubishi Pajero|帕杰罗 Pajero|1982|2021|box|d|F4|A Dakar Rally legend and family 4x4.|达喀尔拉力传奇的家用四驱。|Off-road ability|越野强||
+lancerevo|Mitsubishi Lancer Evolution|Lancer Evo|1992|2016|sd|p|F4|Rally-bred turbo AWD sedan in ten generations.|十代拉力血统涡轮四驱轿车。|Grip|抓地强|Hard-driven used cars|二手多被暴力驾驶
+triton|Mitsubishi Triton|Triton|1978||pu|d|F4|A popular pickup across Asia.|亚洲热门皮卡。|Value and toughness|超值耐用||
+xpander|Mitsubishi Xpander|Xpander|2017||mpv|p|FF|A crossover-styled seven-seater for Southeast Asia.|东南亚跨界风七座车。|Space, ride height|空间、离地高|Modest power|动力一般
+outlander|Mitsubishi Outlander PHEV|欧蓝德 PHEV|2013||suv|ph|F4|One of the first best-selling plug-in hybrid SUVs.|最早热销的插电混动 SUV 之一。|Electric commuting|纯电通勤||
+@subaru|Subaru|斯巴鲁|JP|1953|The car arm of the former Fuji Heavy Industries, loyal to boxer engines and all-wheel drive.|前富士重工汽车部门，坚持水平对置引擎与全时四驱。
+subaru360|Subaru 360|斯巴鲁 360|1958|1971|bug|p|RR|A tiny "ladybird" car that put Japan's families on wheels.|“瓢虫”微型车，让日本家庭开上车。|Charming|可爱|Very slow|很慢
+wrx|Subaru Impreza WRX|翼豹 WRX STI|1992||sd|p|F4|Turbo AWD rally icon in blue and gold.|蓝金涂装的涡轮四驱拉力偶像。|All-weather grip|全天候抓地|Head gasket / engine care|缸垫与引擎需照顾|Subaru WRX
+forester|Subaru Forester|森林人|1997||suv|p|F4|A practical SUV with standard AWD.|标配四驱的实用 SUV。|Visibility, safety|视野与安全|CVT feel|CVT 感觉
+@suzuki|Suzuki|铃木|JP|1909|Started as a loom maker; a specialist in small cars and 4x4s, and India's market leader through Maruti.|起家于织机，专长小车与四驱，经 Maruti 称霸印度。
+jimny|Suzuki Jimny|吉姆尼 Jimny|1970||box|p|F4|A tiny ladder-frame 4x4 with cult appeal.|梯形车架迷你四驱，粉丝众多。|Off-road charm|越野个性|Small boot, bouncy ride|尾箱小、颠簸
+swift|Suzuki Swift|雨燕 Swift|2004||hb|h|FF|A light, fun hatchback.|轻盈有趣的掀背车。|Agile|灵活||
+alto|Suzuki Alto|奥拓 Alto|1979||kei|p|FF|A long-running kei car sold in many countries.|行销多国的长寿轻型车。|Frugal|省油|Very basic|极简
+@daihatsu|Daihatsu|大发|JP|1951|Japan's small-car specialist, now a Toyota subsidiary and Perodua's technical partner.|日本小车专家，丰田子公司、第二国产车技术伙伴。
+copen|Daihatsu Copen|Copen|2002||cv|p|FF|A tiny folding-hardtop roadster.|硬顶折叠迷你敞篷。|Fun in miniature|迷你乐趣|Tiny cabin|空间极小
+tanto|Daihatsu Tanto|Tanto|2003||kei|p|FF|A tall kei car with a pillarless sliding side door.|无 B 柱滑门的高身轻型车。|Huge space|空间超大||
+@isuzu|Isuzu|五十铃|JP|1916|Best known for diesel engines, trucks and pickups.|以柴油引擎、卡车与皮卡闻名。
+dmax|Isuzu D-Max|D-Max|2002||pu|d|F4|A hard-working diesel pickup, very popular in Southeast Asia.|东南亚热门的耐用柴油皮卡。|Diesel durability|柴油耐用|Basic older cabins|旧款内装简单
+117coupe|Isuzu 117 Coupé|117 Coupe|1968|1981|cp|p|FR|An elegant coupé styled in Italy by Giugiaro.|乔治亚罗设计的优雅轿跑。|Design|设计优美|Rare|稀有

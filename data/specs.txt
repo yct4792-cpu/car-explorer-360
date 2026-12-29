@@ -1,0 +1,74 @@
+# id|variant|price|engine|power|torque|0-100|top|economy_or_range|L|W|H|kg|safety|prod (as page says)|page|retrieved
+axia|1.0 VVT-i||1.0-litre VVT-i||||||||||4 stars ASEAN NCAP|2014–present|Perodua_Axia|2026-12-28
+bezza|1.3||1.3 L 1NR-VE I4|94 hp (70 kW) @6000|121 Nm @4000||198 km/h|22.0 km/L (ECE claim)|4170|1620|1525|865–940|5 stars ASEAN NCAP (Advance)|July 2016 – present|Perodua_Bezza|2026-12-28
+x50|1.5 TGDi Flagship||1.5 L turbo I3 (JLH-3G15TD)|177 PS (130 kW) @5500|255 Nm @1500–4000||||4330|1800|1609|1325–1370|ASEAN NCAP 2020 (star count not stated)|September 2020 – present|Proton_X50|2026-12-28
+x70|1.5 TGDi||1.5-litre turbo|177 PS|255 Nm||||4519|1831|1694|1585–1675|ASEAN NCAP 2018: adult 48.99, child 20.80, safety assist 19.44|2018–present|Proton_X70|2026-12-21
+s70|1.5 i-GT turbo 7DCT||1.5 L turbo I4 (BHE15TD)|181 PS (133 kW) @5500|290 Nm @2000–3500|7.5 s|||4602|1809|1466|1300–1319|5 stars ASEAN NCAP (2023)|November 2023 – present|Proton_S70|2026-12-28
+persona|1.6 VVT||1.6-litre VVT||||||||||5 stars ASEAN NCAP|2016–2026|Proton_Persona|2026-12-14
+myvi|1.5 (third generation)||1.5 L 2NR-VE I4|103 PS (76 kW) @6000|137 Nm @4200||||||||ASEAN NCAP 2017 (star count not stated)|May 2005 – present|Perodua_Myvi|2026-12-14
+kancil|850 EZi||847 cc I3 (ED-DE)|50 PS (37 kW)|||||3395|1405|1415|650–690||August 1994 – July 2009|Perodua_Kancil|2026-12-07
+viva|Elite 1.0 auto||1.0 L EJ-VE I3|61 PS (45 kW) @6000|90 Nm @3600||about 160 km/h|15.1 km/L|3575|1475|1530|800||May 2007 – August 2014|Perodua_Viva|2026-09-04
+kelisa|1.0 EZ auto||1.0 L EJ-DE I3|40.5 kW @5200|88.3 Nm @3600||||3490|1490|1420|806||2001–2007|Perodua_Kelisa|2026-11-23
+wira|1.8||1.8 L 4G93 I4|140 PS (103 kW)|||||4270|1680|1385|980–1011||1993–2009|Proton_Wira|2026-12-21
+saga|1.5 Premium (2025)|RM49k (Premium, per cited Paul Tan headline)|1.5 L BHE15PFI I4|120 PS|||||4335|1690|1515|1061–1085||November 2025 – present (third generation)|Proton_Saga_(third_generation)|2026-12-21
+vios|1.5 hybrid|RM104k–110k (Malaysia, HEV and GR Sport)|1.5-litre 2NR-VEX hybrid|111 PS (82 kW) combined|262 Nm combined|||27.8 km/L||||1155–1165|5 stars ASEAN NCAP (2023)|2022–present (latest generation)|Toyota_Vios|2026-12-28
+hilux|2.8 diesel Double Cab||2.8 L 1GD-FTV turbo diesel I4|204 PS (150 kW)|500 Nm (auto)||||5320||||ANCAP 2025: adult 84%, child 89%|March 1968 – present|Toyota_Hilux|2026-12-28
+prius|fifth generation||1.8 L or 2.0 L hybrid|up to 220 hp (164 kW) plug-in hybrid|||||||||IIHS 2023 Top Safety Pick+|December 1997 – present|Prius|2026-12-28
+modelt|1909–1927|$825 (1909 Runabout)|2.9 L inline-four|20 hp (15 kW)|||68 km/h|13–21 mpg-US|3404|1676|1860|540–750||October 1908 – May 1927|Ford_Model_T|2026-12-28
+beetle|Type 1||air-cooled rear flat-four, 995–1584 cc|22–36.8 kW (30–50 PS)|83 Nm (1961)||||4079–4140|1539–1585|1500|730–930||1938–2003|Volkswagen_Beetle|2026-12-21
+etype|Series 1 3.8|£2,097 (1961 test car, incl. tax)|3.8 L six-cylinder XK|265 bhp (198 kW)|325 Nm|7.1 s (0–60 mph, 1961 test)|240 km/h (1961 test)|13.3 L/100 km (1961 test)||||1256 (OTS)||1961–1964 (3.8)|Jaguar_E-Type|2026-12-21
+f40||about US$400,000 (1987)|2936 cc twin-turbo V8|478 PS (352 kW) @7000|577 Nm @4000|4.7 s|321 km/h||4430|1970|1124|1254 (Europe)||1987–1996|Ferrari_F40|2026-12-28
+miura|P400 S||3.9 L V12|370 PS (272 kW) @7700|388 Nm @5500|6.7 s|281 km/h|21 L/100 km|4360|1760|1060|1298 (dry)||1968–1971 (P400S)|Lamborghini_Miura|2026-12-28
+ioniq5|dual motor AWD (2021–2024)||two permanent-magnet motors, 72.6 kWh battery|306 PS (225 kW)|605 Nm|5.2 s||430–460 km (WLTP)|4635|1890|1605|1905–2125|5 stars Euro NCAP (2021)|2021–present|Hyundai_Ioniq_5|2026-12-28
+modely|Long Range AWD||dual motor AWD|384 hp (286 kW)|510 Nm|4.6 s (0–60 mph)|201 km/h|526 km (EPA)|4790|1920|1624|2003|Euro NCAP 2025: adult 91%, child 93%|January 2020 – present|Tesla_Y|2026-12-28
+civictyper|FL5|£46,995 (UK, per cited headline)|2.0 L turbo I4 (K20C1)|330 PS (243 kW) (Japan/Europe)||||||||||2022–present|Honda_Civic_Type_R|2026-12-28
+civic|11th gen 1.5 turbo sedan||1.5 L turbo I4 (L15B7)|182 PS (134 kW) @5700|244 Nm @1700–4500||||4674|1801|1410–1415|1305–1460||2021–present|Honda_Civic_(eleventh_generation)|2026-12-28
+city|e:HEV||1.5 L Atkinson hybrid I4|motor 109 PS (80 kW)|motor 253 Nm|||17.8 km/L (NEDC, Thai spec)|4553 (sedan)||||ASEAN NCAP 2020 (star count not stated)|2019–present|Honda_Grace|2026-12-28
+nsx|first generation 3.0||3.0 L V6 (C30A)|||||||||||1990–2006|Honda_NSX|2026-12-21
+p911|992.1 Carrera S||2981 cc twin-turbo flat-six|450 PS (331 kW) @6500|530 Nm @2300–5000|3.7 s|308 km/h||4519–4535|1852–1900|1289–1303|1515||2019–2024 (992.1 Carrera S)|Porsche_911_(992)|2026-12-28
+golfgti|Mk8 GTI||2.0 L turbo petrol I4|245 PS (180 kW)|370 Nm|6.3 s|250 km/h|7.0–7.3 L/100 km|4284|1789|1456|1255–1465|IIHS Top Safety Pick (2022)|2019–present|Volkswagen_Golf_Mk8|2026-12-28
+model3|Long Range AWD (2018–2024 page figures)||rear PM motor + front induction motor||||233 km/h|499–576 km|4694–4720|1849|1441–1443|1847|5 stars NHTSA (2018 testing)|June 2018 – January 2024|Tesla_Model_3|2026-12-28
+atto3|extended range||permanent-magnet motor, 60.48 kWh LFP|204 PS (150 kW)|310 Nm|7.3 s||420 km (WLTP)|4455|1875|1615||5 stars Euro NCAP (2022)|2022–present|BYD_Atto_3|2026-12-28
+seal|Performance AWD||two motors, 82.56 kWh LFP|530 PS (390 kW)|670 Nm|3.8 s|180 km/h|520 km (WLTP)|4800|1875|1460|1885–2185 (range)||2022–present|BYD_Seal|2026-12-28
+gtr|R35||3.8 L twin-turbo V6 (VR38DETT)|480 PS (353 kW)|583 Nm @3200–5200|3.2 s (0–97 km/h)|318 km/h||4656|1895|1369|1740||2007–2025|Nissan_GT-R|2026-12-28
+mx5|NA 1.6|US$13,995 (base)|1597 cc DOHC I4|115 bhp (86 kW) @6500|136 Nm @5500|8.6 s (0–60 mph, claim)|188 km/h||3970|1675|1235|980||1989–1997|Mazda_MX-5_(NA)|2026-12-14
+mclarenf1|||6.1 L V12 (BMW S70/2)|627 PS (461 kW)|650 Nm||386 km/h (XP5 record)|15 L/100 km|4287|1820|1140|1260||1992–1998|McLaren_F1|2026-12-28
+veyron|16.4|€1,225,000|8.0 L quad-turbo W16|1001 PS (736 kW) @6000|1250 Nm|2.46 s|408 km/h|29 city / 17 hwy L/100 km (EPA)|4462|1998|1204|1888||2005–2011|Bugatti_Veyron|2026-12-28
+ds|DS 19||1911 cc OHV I4|75 hp (56 kW) @4500|||||4826|1791|1464|1270||1955–1975|Citro%C3%ABn_DS|2026-10-26
+mustang65|289 HiPo V8||4.7 L V8|271 bhp (202 kW) @6000|423 Nm @3400|5.2 s (0–60 mph)||||1732||1360||March 1964 – June 1973|Ford_Mustang_(first_generation)|2026-12-21
+corvettec8|Stingray|US$69,995 coupe (2025 MY)|6.2 L V8 (LT2)|490–495 hp|465–470 lb·ft (630–637 Nm)|2.9 s (0–60 mph, claim)|||4630|1933|1234|1654||2020–present|Chevrolet_Corvette_(C8)|2026-12-28
+sl300|gullwing coupé|DM 29,000 / US$6,820|2996 cc straight-six|240 hp (179 kW) SAE gross @6100|294 Nm @4800|9.3 s|260 km/h|17 L/100 km|4520|1790|1300|1295||1954–1957|Mercedes-Benz_300_SL|2026-12-28
+mini|1959 Mini 850||848 cc A-Series I4|33 bhp|||121 km/h||3054|1422|1397|590||1959–1979 (850)|Mini|2026-12-14
+fiat500|Nuova 500 (1957)||479 cc air-cooled twin|13 hp (10 kW)|||||2970|1320|1320|499||1957–1960 (Nuova 500 output)|Fiat_500|2026-12-14
+defender|110 D350 (2024–)||3.0 L diesel I6|350 PS (257 kW)|700 Nm|6.4 s||7.6 L/100 km (NEDC2)|4758–5018|2008 (folded mirrors)|1967|2228–2697 (range)||2019–present|Land_Rover_Defender_(L663)|2026-12-28
+rav4|latest generation hybrid||petrol-electric hybrid|239 PS (176 kW) AWD (North America)|||||||1685|1710–1720|Euro NCAP 2026: crash protection 88%|late 2025 – (latest generation)|Toyota_RAV4|2026-12-28
+landcruiser|300 Series diesel||3.3 L twin-turbo diesel V6|227 kW (304 hp)|700 Nm||||||||ANCAP 2022: adult 89%, child 88%|2022–present (diesel)|Toyota_Land_Cruiser|2026-12-28
+jimny|1.5 (current generation)||1.5 L K15B I4|102 PS (75 kW) @6000|138 Nm @4400||||3550–3645|1645|1720–1730|1070–1135|Euro NCAP 2018: adult 73%, child 84%|2018 – present|Suzuki_Jimny|2026-12-21
+leaf|first generation||electric motor|80 kW (110 hp)||||about 160 km||||||2010–2017|Nissan_Leaf|2026-12-28
+rx7|FD (third generation)||13B-REW twin-turbo rotary|255–280 PS (188–206 kW)|294–314 Nm|||||||1220–1340||1991–2002|Mazda_RX-7|2026-12-14
+db5|||4.0 L DOHC straight-six|282–325 bhp (210–242 kW) @5500|380–390 Nm @4500||233 km/h||4570|1680||1502||1963–1965|Aston_Martin_DB5|2026-12-28
+countach|LP400||3.9 L V12|375 PS (276 kW) @8000|266 lb·ft (361 Nm) @5500|5.4 s|288 km/h (315 claimed)||4140|1887|1070|1300||1974–1978 (LP400)|Lamborghini_Countach|2026-12-07
+gto250||US$18,000 (when new)|2953 cc V12|300 PS (221 kW) @7500|294 Nm @5500||||4325|1600|1210|880–950||1962–1964|Ferrari_250_GTO|2026-12-28
+su7|SU7 Max|299,900 yuan (US$42,239)|two motors, 101 kWh NMC|673 PS (495 kW)|838 Nm|2.78 s|265 km/h|800 km (CLTC)|4997|1963|1440–1455|2205|C-NCAP 2024: 93.5%|2024–present|Xiaomi_SU7|2026-12-28
+wulingmini|2020 original|US$4,162 (2020, starting)|rear motor, 9.2 or 13.8 kWh|27 PS (20 kW)|85 Nm||100 km/h|120–170 km (NEDC)|2917|1493|1621|665–700||2020–present|Wuling_Hongguang_Mini_EV|2026-12-28
+ev6|GT||two motors, 77.4 kWh|585 PS (430 kW)|740 Nm|3.5 s|260 km/h||||1545|||2021–present|Kia_ev6|2026-12-28
+alza|second generation||1.5 L 2NR-VE I4|104 PS (76.5 kW)||||||||||2022 – present (second generation)|Perodua_Alza|2026-12-28
+ativa|1.0 turbo||996 cc turbo I3 (1KR-VET)|98 PS (72 kW) @6000|140 Nm @2400–4000||||4065||1635||ASEAN NCAP 2021: adult 37.48, child 17.36 points|2021 – present (Malaysia)|Daihatsu_Rocky_(A200)|2026-12-28
+iriz|1.6 VVT||1.6 L VVT I4|109 PS (80 kW) @5750|150 Nm @4000|10.1 s (CVT)|185 km/h (CVT)||3945–3965|1722–1740|1554–1574||5 stars ASEAN NCAP (2020)|2014–2025|Proton_P2-30A|2026-12-21
+supra|A80 twin-turbo (Japan)||2997 cc twin-turbo I6 (2JZ-GTE)|280 PS (206 kW)|431 Nm|4.6 s (0–60 mph, best figure)|257 km/h (tested)|||||1490–1570||April 1993 – August 2002 (A80)|Toyota_Supra|2026-12-07
+ae86|4A-GE (Europe)||1.6 L DOHC I4 (4A-GE)|124 PS (91 kW)|142 Nm|||||||950–970||1983–1987|Toyota_Sprinter_AE86|2026-07-25
+alphard|fourth generation hybrid||2.5 L hybrid I4|250 PS (184 kW) combined|236 Nm (engine only)|||||||2130–2230||2023 – present (fourth generation)|Toyota_Alphard|2026-12-28
+fortuner|2.8 diesel (2020–)||2.8 L turbo diesel I4 (1GD-FTV)|204 PS (150 kW)|500 Nm||||||||ANCAP 2019: adult 95%, child 84%|2015 – present (second generation)|Toyota_Fortuner|2026-12-28
+s2000|AP1 (US and EU)||1997 cc DOHC VTEC I4 (F20C)|241 PS (177 kW) @8300|208 Nm @7500||||4112|1750|1270||Euro NCAP 4 stars (2002)|1999–2003 (AP1)|Honda_S2000|2026-12-07
+cx5|2.5 petrol||2.5 L Skyactiv-G I4|||||25 mpg-US combined (EPA, 2024)|||||Euro NCAP 2017: adult 95%, child 80%||Mazda_CX-5|2026-12-28
+skyliner32|R32 GT-R||2.6 L twin-turbo I6 (RB26DETT)|280 PS (206 kW) @6800|353 Nm @4400|||||||1430||August 1989 – November 1994|Nissan_Skyline_GT-R|2026-12-28
+z240|240Z||2.4 L inline-six (L24)|153 PS SAE gross @5600|198 Nm @4400|8.0 s (0–60 mph)|201 km/h|11 L/100 km (typical)|4115|1630||||1969–1978 (S30)|Datsun_240Z|2026-12-28
+quattro|1980 2.1 turbo||2.1 L turbo I5|200 PS (147 kW)|285 Nm @3500|7.1 s|over 220 km/h||4404|1722|1346|1290–1350||1980–1991|Audi_Quattro|2026-12-21
+i3|2013 60 Ah|US$42,275 before incentives|permanent-magnet motor|168 hp (125 kW)|||150 km/h|130 km (EPA)|3999|1775|1578|1195|Euro NCAP 4 stars (2013)|September 2013 – August 2022|BMW_i3_(hatchback)|2026-12-28
+models|Plaid||three motors|1020 hp (760 kW)|1050 Nm|1.98 s (0–60 mph)|322 km/h|335–652 km (model range)|4980–5021|1960|1440|1961–2250 (model range)|Euro NCAP 5 stars (2022)|2012–2026|Model_s|2026-12-28
+cybertruck|tri-motor Cyberbeast|US$99,990 (announced 2023)|three motors|845 hp (630 kW)|13,960 Nm (at the wheels)|2.6 s (0–60 mph)|209 km/h|484–515 km (EPA est.)|5683|2032|1796|3130||2024 – present|Cybertruck|2026-12-28
+seagull|2023|below CN¥90,000|55 kW permanent-magnet motor|75 PS (55 kW)|135 Nm|13.0 s|130 km/h|305–405 km (CLTC)|3780|1540||1160–1240||April 2023–2026|BYD_Seagull|2026-12-28
+gt40|road versions||4.7 L V8||||||4064 (model, not Mk I only)|1778|1029|||1964–1969|Ford_GT40|2026-12-14
+testarossa|original (Europe)||4943 cc flat-12|390 PS (287 kW) @6300|490 Nm @4500|5.8 s|290 km/h (estimated)|||1976||||1984–1991|Ferrari_Testarossa|2026-12-28
+aventador|LP 700-4||6.5 L V12|700 PS (515 kW) @8250|690 Nm @5500|2.9 s|350 km/h|17.2 L/100 km combined|4780|2030|1136|1575 (dry)||February 2011 – September 2022|Aventadors|2026-12-28
+viper|first generation RT/10|US$52,000|8.0 L V10|406 PS (298 kW) @4600|630 Nm @3600|4.2 s|about 266 km/h|12 city / 20 highway mpg-US (EPA)||||1490||1992–2002|Dodge_Viper|2026-12-28

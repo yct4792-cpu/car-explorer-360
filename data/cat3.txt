@@ -1,0 +1,105 @@
+@mini|Mini|迷你 Mini|GB|1959|Born as a British Motor Corporation model; BMW relaunched Mini as a brand in 2001.|原为英国汽车公司车型，2001 年宝马将其重启为品牌。
+mini|Mini (original)|经典 Mini|1959|2000|hb|p|FF|Alec Issigonis turned the engine sideways to fit four people in a tiny car.|引擎横置，小车坐下四人，伊西戈尼斯杰作。|Packaging, fun|空间巧、好玩|Rust, tiny crash space|生锈、防撞弱
+newmini|Mini Hatch (BMW)|新 Mini|2001||hb|p|FF|A premium retro revival.|精品复古重生。|Go-kart feel|卡丁车感|Timing chain on some early cars|早期部分正时链问题|Mini Hatch
+countryman|Mini Countryman|Countryman|2010||cx|ph|F4|The biggest Mini.|最大的 Mini。|Space for a Mini|更实用||
+@landrover|Land Rover|路虎|GB|1948|Created by Rover after WWII as a farm-friendly 4x4.|战后罗孚为农场打造的四驱车。
+series1|Land Rover Series I|路虎 Series I|1948|1958|box|p|F4|The original aluminium-bodied go-anywhere workhorse.|铝车身万能工作车元祖。|Simple and tough|简单耐用|Slow|慢
+defender|Land Rover Defender|卫士|1983||box|d|F4|A rugged icon reinvented on a modern body in 2019.|硬派偶像，2019 年现代化重生。|Off-road|越野|Electrical niggles on new model|新款电子小毛病|Land Rover Defender (L663)
+rangerover|Range Rover|揽胜|1970||suv|d|F4|Pioneered the luxury off-roader.|开创豪华越野车。|Luxury and capability|豪华全能|Reliability reputation|可靠性口碑
+discovery|Land Rover Discovery|发现|1989||suv|d|F4|A family adventure SUV.|家庭探险 SUV。|Seven seats|七座|Air suspension upkeep|空气悬挂保养
+evoque|Range Rover Evoque|极光|2011||cx|p|F4|A concept-car look put into production.|概念车造型量产。|Design|设计|Rear visibility|后方视野
+@jaguar|Jaguar|捷豹|GB|1935|Began as SS Cars; famous for Le Mans wins and elegant sports cars.|前身 SS Cars，以勒芒胜绩与优雅跑车闻名。
+xk120|Jaguar XK120|XK120|1948|1954|cv|p|FR|A sensation as the fastest production car of its day.|当年最快量产车，轰动一时。|Beauty|优美|Cramped|狭窄
+etype|Jaguar E-Type|E-Type|1961|1975|cp|p|FR|Often called the most beautiful car ever made.|常被誉为史上最美汽车。|Looks and pace|颜值与速度|Cooling and rust|散热与生锈
+xj|Jaguar XJ|XJ|1968|2019|sd|p|FR|Jaguar's graceful luxury sedan.|捷豹优雅豪华轿车。|Ride|乘坐感|Older electrics|旧款电路
+xj220|Jaguar XJ220|XJ220|1992|1994|sc|p|MR|A record-setting supercar of the early 1990s.|90 年代初极速纪录超跑。|Speed|极速|Turbo lag|涡轮迟滞
+ftype|Jaguar F-Type|F-Type|2013|2024|cp|p|FR|A modern Jaguar sports car.|现代捷豹跑车。|Sound|声浪|Small boot|尾箱小
+ipace|Jaguar I-Pace|I-Pace|2018|2025|cx|e|E4|Jaguar's electric crossover, World Car of the Year 2019.|捷豹电动跨界，2019 世界年度车。|Handling|操控|Battery recalls|电池召回
+@astonmartin|Aston Martin|阿斯顿·马丁|GB|1913|Hand-built British grand tourers; a long James Bond link.|英国手工 GT，与 007 渊源深厚。
+db5|Aston Martin DB5|DB5|1963|1965|cp|p|FR|The James Bond car.|007 座驾。|Elegance|优雅|Value and upkeep|昂贵
+vantage|Aston Martin Vantage|Vantage|2005||cp|p|FR|Aston's compact sports car.|紧凑跑车。|Sound and style|声浪造型||
+db11|Aston Martin DB11|DB11|2016|2023|cp|p|FR|A twin-turbo grand tourer.|双涡轮 GT。|Touring|长途舒适||
+valkyrie|Aston Martin Valkyrie|Valkyrie 女武神|2021||sc|h|MR|A road car designed with Formula One thinking.|以 F1 思维设计的公路车。|Downforce|下压力|Extremely rare|极稀有
+@rollsroyce|Rolls-Royce|劳斯莱斯|GB|1906|Charles Rolls and Henry Royce set the standard for luxury; BMW-owned since 2003.|罗尔斯与莱斯树立豪华标准，2003 年起归宝马。
+silverghost|Rolls-Royce Silver Ghost|银魅|1907|1926|vin|p|FR|Its quiet reliability earned the "best car in the world" title.|静谧可靠赢得“世界最好汽车”美誉。|Refinement|精致||
+phantom|Rolls-Royce Phantom|幻影|1925||sd|p|FR|The flagship limousine; rear-hinged coach doors today.|旗舰礼宾车，如今对开门。|Silence|静谧|Cost|价格
+spectre|Rolls-Royce Spectre|闪灵 Spectre|2023||cp|e|E4|Rolls-Royce's first electric car.|劳斯莱斯首款电动车。|Silent luxury|静奢||
+cullinan|Rolls-Royce Cullinan|库里南|2018||suv|p|F4|The brand's first SUV.|品牌首款 SUV。|Luxury anywhere|处处豪华|Thirsty|耗油
+@bentley|Bentley|宾利|GB|1919|Founded by W.O. Bentley; early Le Mans winner, now part of VW Group.|W.O.宾利创立，早期勒芒冠军，现属大众集团。
+blower|Bentley Blower|宾利 Blower|1929|1931|vin|p|FR|The supercharged Le Mans racer of the "Bentley Boys".|“宾利男孩”的机械增压赛车。|Legend|传奇||Bentley 4½ Litre
+continentalgt|Bentley Continental GT|欧陆 GT|2003||cp|ph|F4|A fast luxury coupé that revived Bentley.|让宾利复兴的豪华 GT。|Speed and comfort|快又舒适|Heavy, costly|重、贵
+bentayga|Bentley Bentayga|添越|2016||suv|ph|F4|Bentley's SUV.|宾利 SUV。|Craftsmanship|工艺||
+@mclaren|McLaren|迈凯伦|GB|1963|Founded by racer Bruce McLaren; an F1 team and supercar maker.|赛车手布鲁斯·迈凯伦创立，F1 车队与超跑厂。
+mclarenf1|McLaren F1|F1|1992|1998|sc|p|MR|A three-seat, central-driver supercar; the fastest naturally aspirated production car.|三座中置驾驶位超跑，最快自然吸气量产车。|Legend|传奇|Priceless|天价
+p1|McLaren P1|P1|2013|2015|sc|h|MR|A hybrid hypercar.|混动超级跑车。|Performance|性能|Limited|限量
+m720s|McLaren 720S|720S|2017|2023|sc|p|MR|A carbon-tub supercar with dihedral doors.|碳纤单体壳、蝴蝶门。|Blistering pace|极快|Electrical niggles|电子小毛病
+@lotus|Lotus|路特斯|GB|1948|Colin Chapman's rule: "simplify, then add lightness". Geely holds a majority since 2017.|查普曼理念“简化再减重”，2017 年起吉利控股。
+seven|Lotus Seven|Lotus Seven|1957|1972|cv|p|FR|A stripped-down kit sports car, still copied as Caterham.|极简套件跑车，Caterham 延续至今。|Pure|纯粹|No comfort|不舒适
+elise|Lotus Elise|Elise|1996|2021|cv|p|MR|A featherweight mid-engined roadster.|超轻中置敞篷。|Handling|操控|Hard to get in|进出难
+emira|Lotus Emira|Emira|2022||cp|p|MR|Lotus's last petrol sports car.|路特斯最后的燃油跑车。|Looks|好看||
+eletre|Lotus Eletre|Eletre|2023||suv|e|E4|An electric hyper-SUV.|电动超级 SUV。|Power|动力|Weight|重
+@mg|MG|名爵 MG|GB|1924|British sports-car maker, owned by China's SAIC since 2007.|英国跑车品牌，2007 年起属上汽。
+mgb|MG MGB|MGB|1962|1980|cv|p|FR|The classic affordable British roadster.|平价英式敞篷经典。|Charm|魅力|Rust|生锈|MG MGB
+mg4|MG4 EV|MG4|2022||hb|e|ER|A low-priced rear-drive electric hatch.|平价后驱电动掀背车。|Value|超值|Software niggles|软件小毛病
+mgzs|MG ZS|MG ZS|2017||cx|p|FF|A budget crossover with an EV version.|平价跨界车，有电动版。|Price|价格||
+@fiat|Fiat|菲亚特|IT|1899|Turin's giant of small cars, now part of Stellantis.|都灵小车巨头，现属 Stellantis。
+topolino|Fiat 500 Topolino|Topolino 小老鼠|1936|1955|bug|p|FR|A tiny pre-war car that motorised Italy.|战前小车，让意大利开上车。|Charm|可爱|Slow|慢
+fiat500|Fiat 500 (1957)|菲亚特 500|1957|1975|bug|p|RR|The cheerful rear-engined city car of Italy's boom years.|意大利经济奇迹的后置小车。|Cute, easy to park|可爱好停|Very slow|很慢
+fiat600|Fiat 600|600|1955|1969|bug|p|RR|A rear-engined family car built in many countries.|多国生产的后置家用小车。|Simple|简单||
+fiat124|Fiat 124 Spider|124 Spider|1966|1985|cv|p|FR|A Pininfarina-styled roadster.|宾尼法利纳敞篷。|Style|造型|Rust|生锈
+panda|Fiat Panda|熊猫 Panda|1980||hb|p|FF|Giugiaro's clever, boxy utility car.|乔治亚罗的方正实用小车。|Practical|实用|Basic|简陋
+new500|Fiat 500 (2007)|新 500|2007||hb|h|FF|A retro revival, also electric from 2020.|复古重生，2020 起有电动版。|Style|时尚|Small rear seats|后座小
+@ferrari|Ferrari|法拉利|IT|1947|Enzo Ferrari built road cars to fund racing; the prancing horse is the most successful F1 name.|恩佐·法拉利造市售车养赛车，跃马是 F1 最成功名号。
+gto250|Ferrari 250 GTO|250 GTO|1962|1964|cp|p|FR|Only 36 built; among the most valuable cars ever sold.|仅 36 台，史上最昂贵车之一。|Legend|传奇|Priceless|天价
+dino|Dino 246 GT|Dino 246|1969|1974|cp|p|MR|A compact mid-engined V6 beauty.|精致中置 V6。|Beauty|优美|Rust|生锈|Dino (automobile)
+daytona|Ferrari 365 GTB/4 Daytona|Daytona|1968|1973|cp|p|FR|A front-engined V12 grand tourer.|前置 V12 GT。|Speed|速度|Heavy steering|转向重|Ferrari Daytona
+testarossa|Ferrari Testarossa|红头 Testarossa|1984|1991|sc|p|MR|Side strakes made it the poster car of the 1980s.|侧面栅格，80 年代海报车。|80s icon|80 年代偶像|Costly belt service|皮带保养贵
+f40|Ferrari F40|F40|1987|1992|sc|p|MR|A stripped twin-turbo supercar for Ferrari's 40th year.|四十周年纪念的双涡轮轻量超跑。|Raw|原始|Turbo surge, no comforts|涡轮突发、无舒适
+f50|Ferrari F50|F50|1995|1997|sc|p|MR|A V12 with Formula One roots.|F1 血统 V12。|Engine|引擎|Rare|稀有
+enzo|Ferrari Enzo|Enzo|2002|2004|sc|p|MR|Named after the founder, packed with F1 tech.|以创始人命名，满载 F1 科技。|Performance|性能|Rare|稀有|Enzo Ferrari (automobile)
+f458|Ferrari 458 Italia|458|2009|2015|sc|p|MR|A naturally aspirated V8 masterpiece.|自然吸气 V8 杰作。|Sound|声浪|Early fire recall|早期起火召回
+laferrari|LaFerrari|拉法|2013|2018|sc|h|MR|Ferrari's first hybrid hypercar.|首款混动旗舰超跑。|Performance|性能|Limited|限量
+sf90|Ferrari SF90 Stradale|SF90|2019|2024|sc|ph|M4|A plug-in hybrid supercar with AWD.|插混四驱超跑。|Acceleration|加速|Complex|复杂
+purosangue|Ferrari Purosangue|Purosangue|2022||suv|p|F4|Ferrari's first four-door, V12.|首款四门 V12。|V12 practicality|实用 V12||
+@lamborghini|Lamborghini|兰博基尼|IT|1963|A tractor maker's answer to Ferrari; now owned by Audi.|拖拉机厂主向法拉利叫板，现属奥迪。
+miura|Lamborghini Miura|Miura|1966|1973|sc|p|MR|Often called the first modern supercar, with a sideways V12 behind the seats.|公认首款现代超跑，V12 横置中后。|Beauty|绝美|Front lift at speed|高速车头发飘
+countach|Lamborghini Countach|Countach|1974|1990|sc|p|MR|The wedge with scissor doors that defined the poster supercar.|楔形剪刀门，定义超跑海报。|Drama|戏剧性|Poor rear view|后视极差
+diablo|Lamborghini Diablo|Diablo|1990|2001|sc|p|MR|The 1990s flagship V12.|90 年代 V12 旗舰。|Speed|速度|Heavy controls|操控沉重
+gallardo|Lamborghini Gallardo|Gallardo|2003|2013|sc|p|M4|The best-selling Lamborghini of its time.|当时最畅销兰博。|Usable|可日常|Clutch wear (e-gear)|E-gear 离合磨损
+aventador|Lamborghini Aventador|Aventador|2011|2022|sc|p|M4|A carbon-tub V12 flagship.|碳纤单体壳 V12。|Theatre|气势|Jerky automated gearbox|变速顿挫
+huracan|Lamborghini Huracán|Huracán 小牛|2014|2024|sc|p|M4|The V10 successor to the Gallardo.|接班 Gallardo 的 V10。|Sound|声浪||
+urus|Lamborghini Urus|Urus|2018||suv|ph|F4|A super-SUV that doubled the brand's sales.|让销量翻倍的超级 SUV。|Speed with space|又快又实用|Thirsty|耗油
+@alfaromeo|Alfa Romeo|阿尔法·罗密欧|IT|1910|Milan marque with a rich racing heart.|米兰品牌，赛车血统深厚。
+spider|Alfa Romeo Spider (Duetto)|Spider|1966|1993|cv|p|FR|The roadster from The Graduate.|电影《毕业生》敞篷。|Charm|浪漫|Rust|生锈
+giulia|Alfa Romeo Giulia|Giulia|2016||sd|p|FR|A sharp-handling sports sedan.|操控犀利运动轿车。|Drive|好开|Electrical niggles|电子小毛病|Alfa Romeo Giulia (952)
+alfa4c|Alfa Romeo 4C|4C|2013|2020|cp|p|MR|A tiny carbon-fibre sports car.|迷你碳纤跑车。|Light|轻|No power steering|无助力
+@lancia|Lancia|蓝旗亚|IT|1906|Turin innovator and rally champion.|都灵创新者，拉力冠军。
+stratos|Lancia Stratos|Stratos|1973|1978|cp|p|MR|A rally weapon with a Ferrari V6.|法拉利 V6 拉力利器。|Rally wins|拉力胜绩|Twitchy|极敏感
+delta|Lancia Delta Integrale|Delta Integrale|1987|1994|hb|p|F4|Six straight rally constructors' titles for the Delta.|Delta 创下拉力制造商六连冠。|Grip|抓地|Rust, parts|生锈、零件难
+@maserati|Maserati|玛莎拉蒂|IT|1914|Trident-badged sports and grand touring cars from Modena.|摩德纳三叉戟跑车与 GT。
+ghibli|Maserati Ghibli|Ghibli|1967|2023|sd|p|FR|From 1960s coupé to modern sports sedan.|从 60 年代轿跑到现代运动轿车。|Sound|声浪|Depreciation|贬值快
+granturismo|Maserati GranTurismo|GranTurismo|2007||cp|p|FR|A four-seat grand tourer.|四座 GT。|Voice|声浪||
+@citroen|Citroën|雪铁龙|FR|1919|French innovator of front-wheel drive and hydropneumatic suspension.|法国创新者，前驱与液气悬挂先驱。
+traction|Citroën Traction Avant|Traction Avant|1934|1957|sd|p|FF|Early mass-market front drive with a unitary body.|早期量产前驱与承载车身。|Advanced|超前|Rust|生锈
+cv2|Citroën 2CV|2CV 丑小鸭|1948|1990|bug|p|FF|Designed to carry eggs across a ploughed field without breaking them.|设计目标：载鸡蛋过农田不破。|Soft ride, simple|舒适简单|Very slow, rust|很慢、生锈
+ds|Citroën DS|DS 女神|1955|1975|sd|p|FF|A spaceship-like sedan with self-levelling suspension and disc brakes.|太空船造型、自动水平悬挂与碟刹。|Ride comfort|舒适|Hydraulics need care|液压需维护
+mehari|Citroën Méhari|Méhari|1968|1988|box|p|FF|A plastic-bodied beach buggy.|塑料车身沙滩车。|Fun|好玩||
+ami|Citroën Ami (electric)|Ami|2020||mv|e|EF|A tiny electric quadricycle.|迷你电动四轮车。|City simple|城市代步|Slow|慢
+c3|Citroën C3|C3|2002||hb|p|FF|A comfort-minded small hatch.|注重舒适的小车。|Comfort|舒适||
+@peugeot|Peugeot|标致|FR|1810|A family firm that made tools and bicycles before cars in the 1890s.|家族企业，造过工具与自行车，1890 年代造车。
+p205|Peugeot 205|205|1983|1998|hb|p|FF|The hatch that saved Peugeot; the GTI is a classic.|拯救标致的小车，GTI 经典。|Lively|活泼|Lift-off oversteer|收油甩尾
+p504|Peugeot 504|504|1968|2006|sd|p|FR|A tough sedan beloved in Africa.|非洲钟爱的耐用轿车。|Durability|耐用||
+p3008|Peugeot 3008|3008|2008||suv|ph|FF|A stylish crossover with i-Cockpit.|i-Cockpit 时尚跨界。|Design|设计||
+p208|Peugeot 208|208|2012||hb|p|FF|A modern supermini with electric option.|现代小车，有电动版。|Style|时尚|Wet timing belt on some 1.2|部分 1.2 湿式皮带问题
+@renault|Renault|雷诺|FR|1899|French pioneer, state-owned after WWII and allied with Nissan since 1999.|法国先驱，战后国有化，1999 年起与日产结盟。
+r4|Renault 4|R4|1961|1994|hb|p|FF|A practical hatch with a flat floor, sold worldwide.|平地板实用掀背车，行销全球。|Practical|实用|Rust|生锈
+r5|Renault 5|R5|1972||hb|e|EF|A chic supermini, reborn electric in 2024.|时髦小车，2024 年电动重生。|Charm|魅力||
+clio|Renault Clio|Clio|1990||hb|h|FF|A best-selling European supermini.|欧洲畅销小车。|All-round|均衡||
+espace|Renault Espace|Espace|1984||mpv|h|FF|One of the first European MPVs.|欧洲最早的 MPV 之一。|Space|空间|Electronics on older cars|旧款电子
+twingo|Renault Twingo|Twingo|1993||hb|p|FF|A cute one-box city car.|可爱单厢城市车。|Clever space|空间巧||
+alpinea110|Alpine A110|Alpine A110|1961||cp|p|MR|A light French sports car; rally champion, reborn in 2017.|轻量法国跑车，拉力冠军，2017 重生。|Agility|灵巧|Tight boot|尾箱小
+@bugatti|Bugatti|布加迪|FR|1909|Ettore Bugatti's artful racers in Molsheim; revived with 1,000+ hp hypercars.|埃托雷·布加迪的艺术赛车，现代复兴为千匹超跑。
+type35|Bugatti Type 35|Type 35|1924|1931|vin|p|FR|One of the most successful racing cars in history.|史上最成功赛车之一。|Winner|战绩||
+atlantic|Bugatti Type 57SC Atlantic|Atlantic|1936|1938|cp|p|FR|Only four made; a riveted-spine art object.|仅四台，铆接背脊艺术品。|Art|艺术|Priceless|天价|Bugatti Type 57
+veyron|Bugatti Veyron|威龙 Veyron|2005|2015|sc|p|M4|The first production car with over 1,000 PS and 400 km/h.|首款超 1000 匹、400 公里量产车。|Speed|极速|Enormous running costs|养护天价
+chiron|Bugatti Chiron|Chiron|2016|2024|sc|p|M4|The Veyron's successor.|威龙继任者。|Speed|极速|Cost|价格

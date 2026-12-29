@@ -1,0 +1,106 @@
+@volkswagen|Volkswagen|大众|DE|1937|Founded to build a "people's car". The Beetle and later the Golf made it one of the world's largest groups.|为造“国民车”而创立，甲壳虫与高尔夫让它成为全球最大车企之一。
+beetle|Volkswagen Beetle|甲壳虫|1938|2003|bug|p|RR|Ferdinand Porsche's air-cooled rear-engined people's car; over 21 million built.|费迪南·保时捷设计的风冷后置国民车，产量逾 2100 万。|Simple, iconic|简单经典|Weak heater, light crash protection|暖气弱、防撞差
+type2|Volkswagen Type 2 (Bus)|面包车 T1|1950|2013|van|p|RR|The split-screen bus that became a symbol of freedom and road trips.|分体挡风玻璃巴士，自由与公路旅行象征。|Space and charm|空间与魅力|Slow, rust|慢、易锈|Volkswagen Type 2
+karmann|Volkswagen Karmann Ghia|Karmann Ghia|1955|1974|cp|p|RR|Beetle mechanicals under elegant Italian-styled coachwork.|甲壳虫底盘配意式优雅车身。|Looks|好看|Rust|生锈
+golf|Volkswagen Golf|高尔夫|1974||hb|p|FF|Giugiaro's crisp hatchback replaced the Beetle and set the class standard.|乔治亚罗设计的掀背车接班甲壳虫，成为同级标杆。|All-round quality|均衡||
+golfgti|Volkswagen Golf GTI|高尔夫 GTI|1976||hb|p|FF|The original mass-market hot hatch, with tartan seats and a red grille stripe.|钢炮鼻祖，格纹座椅与红色饰条。|Fun and practical|好玩实用|DSG and water-pump costs on some|部分双离合与水泵费用|Volkswagen Golf GTI
+passat|Volkswagen Passat|帕萨特|1973||sd|d|FF|VW's family sedan and wagon.|大众家用轿车与旅行车。|Space|空间||
+polo|Volkswagen Polo|Polo|1975||hb|p|FF|A grown-up feeling supermini.|质感成熟的小型车。|Refinement|精致||
+tiguan|Volkswagen Tiguan|途观 Tiguan|2007||suv|p|F4|VW's best-selling SUV.|大众热销 SUV。|Solid feel|扎实||
+phaeton|Volkswagen Phaeton|辉腾|2002|2016|sd|p|F4|An ultra-luxury sedan wearing a VW badge.|挂大众标的超豪华轿车。|Refinement|极精致|Very costly to repair|维修极贵
+id4|Volkswagen ID.4|ID.4|2020||suv|e|ER|A global electric SUV on the MEB platform.|MEB 平台全球电动 SUV。|Space, ride|空间舒适|Early software complaints|早期软件投诉
+idbuzz|Volkswagen ID. Buzz|ID. Buzz|2022||van|e|ER|An electric reimagining of the classic bus.|经典巴士的电动重生。|Style and space|风格与空间|Price|价格高
+@porsche|Porsche|保时捷|DE|1931|Began as Ferdinand Porsche's design office; built its own sports cars from 1948.|起初是设计事务所，1948 年起自造跑车。
+p356|Porsche 356|356|1948|1965|cp|p|RR|Porsche's first production sports car, light and rounded.|保时捷首款量产跑车，轻巧圆润。|Pure and collectible|纯粹、收藏|Rust|生锈
+p911|Porsche 911|911|1964||cp|p|RR|The rear-engined flat-six sports car, evolved for six decades without losing its shape.|后置水平六缸跑车，六十年进化不改轮廓。|Performance every day|日常可用的性能|Early water-cooled IMS bearing issue (996/997)|早期水冷 IMS 轴承问题|Porsche 911 (992)
+p917|Porsche 917|917|1969|1973|sc|p|MR|The racer that gave Porsche its first Le Mans wins.|为保时捷赢得首个勒芒冠军的赛车。|Legend|传奇|Race car|赛车
+p959|Porsche 959|959|1986|1993|sc|p|F4|A tech showcase with twin turbos and clever all-wheel drive.|双涡轮智能四驱的科技旗舰。|Ahead of its time|超前科技|Very rare|极稀有
+boxster|Porsche Boxster|Boxster|1996||cv|p|MR|A mid-engined roadster that rescued the company.|拯救公司的中置敞篷。|Balance|平衡|IMS bearing on early cars|早期 IMS 轴承
+cayman|Porsche Cayman|Cayman|2005||cp|p|MR|The coupé sibling of the Boxster.|Boxster 的硬顶兄弟。|Handling|操控||
+cayenne|Porsche Cayenne|卡宴|2002||suv|h|F4|Porsche's SUV, controversial then hugely profitable.|保时捷 SUV，起初争议后大赚。|Fast and practical|又快又实用|Running costs|养护贵
+carreragt|Porsche Carrera GT|Carrera GT|2004|2007|sc|p|MR|A V10 manual supercar with a racing clutch.|V10 手排超跑，赛车离合器。|Raw driving|原始刺激|Demanding to drive|难驾驭
+taycan|Porsche Taycan|Taycan|2019||sd|e|E4|Porsche's first electric sports sedan with 800-volt charging.|首款电动运动轿车，800 伏快充。|Fast, repeatable|性能持久|Some battery recalls|部分电池召回
+macan|Porsche Macan|Macan|2014||cx|p|F4|A compact sporty SUV, electric from 2024.|紧凑运动 SUV，2024 起推电动版。|Sharp to drive|好开||
+@bmw|BMW|宝马|DE|1916|Began with aircraft engines and motorcycles; the 1960s "New Class" defined its sports-sedan identity.|始于航空引擎与摩托车，1960 年代“新级别”确立运动轿车形象。
+isetta|BMW Isetta|Isetta|1955|1962|bug|p|RR|A bubble car with a front-opening door.|车头开门的泡泡车。|Tiny and charming|迷你可爱|Very slow|很慢
+bmw507|BMW 507|507|1956|1959|cv|p|FR|A beautiful V8 roadster, only about 250 made.|绝美 V8 敞篷，仅约 250 台。|Design|设计|Extremely rare|极稀有
+bmw2002|BMW 2002|2002|1968|1976|sd|p|FR|The compact sporty sedan that set BMW's direction.|定义宝马方向的运动小轿车。|Lively|活泼|Rust|生锈
+bmw3|BMW 3 Series|3 系|1975||sd|p|FR|The benchmark compact executive sedan.|紧凑行政轿车标杆。|Handling|操控|Cooling and oil leaks on older cars|旧车冷却与漏油
+m3|BMW M3|M3|1986||cp|p|FR|Born for touring-car homologation, now BMW's performance icon.|为房车赛认证而生的性能偶像。|Performance|性能|Rod bearings on some V8/S54|部分引擎轴瓦问题
+m1|BMW M1|M1|1978|1981|sc|p|MR|BMW's first mid-engined supercar.|宝马首款中置超跑。|Rare|稀有||
+bmw5|BMW 5 Series|5 系|1972||sd|h|FR|The mid-size executive sedan.|中大型行政轿车。|Comfort and drive|舒适好开||
+bmw7|BMW 7 Series|7 系|1977||sd|ph|FR|BMW's flagship limousine, a tech showcase.|宝马旗舰轿车，科技先锋。|Technology|科技|Depreciation, complex electronics|贬值快、电子复杂
+x5|BMW X5|X5|1999||suv|ph|F4|The "sports activity vehicle" that brought handling to SUVs.|把操控带给 SUV。|Drive and space|操控与空间|Air suspension and cooling upkeep|空气悬挂与冷却保养
+i3|BMW i3|i3|2013|2022|hb|e|ER|A carbon-fibre city EV with rear-hinged doors.|碳纤车身对开门城市电动车。|Light, clever|轻巧创新|Short early range|早期续航短
+i8|BMW i8|i8|2014|2020|sc|ph|M4|A plug-in hybrid sports car with butterfly doors.|蝴蝶门插混跑车。|Futuristic|未来感|Tight entry|上下车难
+z4|BMW Z4|Z4|2002||cv|p|FR|BMW's two-seat roadster.|宝马双座敞篷。|Long-nose fun|长车头乐趣||
+@mercedes|Mercedes-Benz|梅赛德斯-奔驰|DE|1926|Formed from Daimler and Benz, whose founders built the first petrol automobiles in the 1880s.|由戴姆勒与奔驰合并，两者创始人在 1880 年代造出最早的汽油车。
+benzpatent|Benz Patent-Motorwagen|奔驰一号车|1886|1893|vin|p|RR|Karl Benz's three-wheeler, widely regarded as the first practical petrol automobile.|卡尔·奔驰的三轮车，公认首辆实用汽油汽车。|The beginning|汽车起点||
+sl300|Mercedes-Benz 300 SL|300 SL 鸥翼|1954|1963|sp|p|FR|Gullwing doors and fuel injection made it the supercar of the 1950s.|鸥翼门与燃油喷射，1950 年代超跑。|Iconic|经典|Hot cabin, tricky rear axle|车内闷热、后轴难控
+pagoda|Mercedes-Benz 230/280 SL Pagoda|塔顶 SL|1963|1971|cv|p|FR|Elegant roadster with a concave "pagoda" hardtop.|凹顶“宝塔”硬顶优雅敞篷。|Elegance|优雅|Rust|生锈|Mercedes-Benz W113
+w123|Mercedes-Benz W123|W123|1976|1986|sd|d|FR|The sedan famous for running forever as a taxi.|开不坏的出租车传奇。|Durability|耐用|Slow diesels|柴油版慢
+gclass|Mercedes-Benz G-Class|G 级大G|1979||box|p|F4|A military-born off-roader turned luxury icon.|军用出身的豪华越野偶像。|Presence and off-road|气场与越野|Price, thirst|贵、耗油
+cclass|Mercedes-Benz C-Class|C 级|1993||sd|h|FR|Mercedes' compact executive sedan.|奔驰紧凑行政轿车。|Comfort|舒适||
+eclass|Mercedes-Benz E-Class|E 级|1993||sd|h|FR|The core executive sedan.|核心行政轿车。|Comfort and safety|舒适安全||
+sclass|Mercedes-Benz S-Class|S 级|1972||sd|ph|FR|The flagship that often debuts safety technology, such as ABS and airbags.|旗舰轿车，常首发 ABS、气囊等安全科技。|Safety, comfort|安全舒适|Costly electronics when old|老车电子维修贵
+aclass|Mercedes-Benz A-Class|A 级|1997||hb|p|FF|Started tall and clever, now a sporty compact.|起初高身巧思，如今运动小车。|Tech cabin|科技座舱|Early car failed the "moose test" (fixed)|初代“麋鹿测试”翻车（已改）
+slrmclaren|Mercedes-Benz SLR McLaren|SLR 迈凯伦|2003|2010|sc|p|FR|A grand-touring supercar built with McLaren.|与迈凯伦合造的超跑。|Speed|速度|Brake feel|刹车脚感
+amggt|Mercedes-AMG GT|AMG GT|2014||sp|p|FR|AMG's own sports car.|AMG 自主跑车。|Sound and pace|声浪性能||
+eqs|Mercedes-Benz EQS|EQS|2021||lb|e|E4|A very aerodynamic electric flagship.|超低风阻电动旗舰。|Range and quiet|续航静谧|Styling divides opinion|造型见仁见智
+smart|Smart Fortwo|Smart Fortwo|1998|2024|mv|p|RR|A two-seat city car short enough to park nose-in.|短到可垂直停车的双座车。|Parking|好停车|Jerky early gearbox|早期变速顿挫
+@audi|Audi|奥迪|DE|1910|One of the four brands behind the Auto Union rings; known for quattro all-wheel drive.|四环来自汽车联盟四品牌，以 quattro 四驱闻名。
+quattro|Audi Quattro|quattro|1980|1991|cp|p|F4|Turbo all-wheel drive that changed rallying.|改变拉力赛的涡轮四驱。|Traction|抓地|Parts scarcity|零件难找
+a4|Audi A4|A4|1994||sd|p|FF|Audi's compact executive car.|奥迪紧凑行政轿车。|Cabin quality|内装质感|Oil use on some 2.0 TFSI|部分 2.0T 烧机油
+a6|Audi A6|A6|1994||sd|h|FF|The executive sedan.|行政轿车。|Refined|精致||
+a8|Audi A8|A8|1994||sd|h|F4|Flagship with an aluminium body.|全铝车身旗舰。|Light luxury|轻量豪华|Repair costs|维修贵
+tt|Audi TT|TT|1998|2023|cp|p|FF|A Bauhaus-inspired compact coupé.|包豪斯风格小轿跑。|Design|设计|Early high-speed stability recall|早期高速稳定性召回
+r8|Audi R8|R8|2006|2024|sc|p|M4|A mid-engined supercar usable every day.|可日常使用的中置超跑。|V10 sound|V10 声浪|Running costs|养护贵
+q7|Audi Q7|Q7|2005||suv|d|F4|Audi's first big SUV.|奥迪首款大型 SUV。|Space|空间||
+etrongt|Audi e-tron GT|e-tron GT|2021||sd|e|E4|An electric grand tourer related to the Taycan.|与 Taycan 同源的电动 GT。|Style and speed|帅且快||
+@opel|Opel|欧宝|DE|1899|A long-standing German volume maker, now part of Stellantis.|德国老牌量产车厂，现属 Stellantis。
+corsa|Opel Corsa|Corsa|1982||hb|p|FF|A popular European supermini.|欧洲热门小型车。|Value|实惠||
+opelgt|Opel GT|Opel GT|1968|1973|cp|p|FR|A small coupé with pop-up lamps that roll over.|翻转式头灯小轿跑。|Style|造型|Rust|生锈
+@trabant|Trabant|卫星牌 Trabant|DE|1957|East Germany's people's car, made in Zwickau until 1991.|东德国民车，1991 年停产。
+trabant601|Trabant 601|卫星 601|1964|1990|sd|p|FF|A two-stroke car with a Duroplast body; long waiting lists.|二冲程、塑料车身，排队多年才买到。|Simple|简单|Smoky two-stroke|冒蓝烟
+@ford|Ford|福特|US|1903|Henry Ford's moving assembly line (1913) made cars affordable to ordinary people.|亨利·福特 1913 年的流水线让汽车走进寻常百姓家。
+modelt|Ford Model T|T 型车|1908|1927|vin|p|FR|The car that put the world on wheels, with over 15 million built.|让世界装上轮子，产量逾 1500 万。|Tough and cheap|皮实便宜|Unusual pedal controls|操作特殊
+modela|Ford Model A|A 型车|1927|1931|vin|p|FR|The Model T's much-improved successor.|T 型车的升级接班者。|Improved|大幅进步||
+fordv8|Ford V8 (1932)|1932 福特 V8|1932|1934|vin|p|FR|The first affordable V8, a hot-rod favourite.|首款平价 V8，改装车最爱。|Power for money|平价动力||Ford Model B (1932)
+tbird|Ford Thunderbird|雷鸟|1955|2005|cv|p|FR|A personal luxury two-seater that grew larger.|个人豪华车，后来越造越大。|Style|风格||
+fseries|Ford F-Series|F 系列皮卡|1948||pu|p|F4|America's best-selling vehicle line for decades.|数十年美国最畅销车系。|Capability|能力强|Size and fuel use|大而耗油
+mustang65|Ford Mustang (1st gen)|野马一代|1964|1973|cp|p|FR|Created the "pony car" class overnight.|一夜开创“小马车”级别。|Iconic|经典|Basic brakes, rust|刹车简陋、生锈|Ford Mustang (first generation)
+mustang|Ford Mustang|野马 Mustang|1964||cp|p|FR|Still the V8 coupé for everyone.|大众 V8 轿跑至今。|Value performance|平价性能||
+gt40|Ford GT40|GT40|1964|1969|sc|p|MR|Built to beat Ferrari; won Le Mans four years running (1966–69).|为击败法拉利而生，1966–69 勒芒四连冠。|Legend|传奇|Race car|赛车
+fordgt|Ford GT|Ford GT|2004|2022|sc|p|MR|A modern homage to the GT40.|GT40 的现代致敬。|Speed|速度|Limited|限量
+focus|Ford Focus|福克斯|1998|2025|hb|p|FF|A family hatch praised for handling.|以操控著称的家用掀背车。|Handling|操控|PowerShift dual-clutch faults (some markets)|部分 PowerShift 双离合故障
+fiesta|Ford Fiesta|嘉年华|1976|2023|hb|p|FF|Ford's long-running supermini.|福特长寿小车。|Fun|好开|PowerShift on some|部分双离合问题
+explorer|Ford Explorer|探险者|1990||suv|p|F4|Helped start the American SUV boom.|掀起美国 SUV 热潮。|Family space|家庭空间|1990s tyre/rollover controversy|90 年代轮胎翻车风波
+ranger|Ford Ranger|Ranger|1983||pu|d|F4|A global mid-size pickup.|全球中型皮卡。|Powerful|有力||
+mache|Ford Mustang Mach-E|Mach-E|2020||suv|e|ER|An electric SUV wearing the Mustang badge.|挂野马标的电动 SUV。|Fun EV|好开电动|Early recalls|早期召回
+f150lightning|Ford F-150 Lightning|F-150 电动皮卡|2022|2025|pu|e|E4|An electric version of America's favourite truck.|美国最爱皮卡的电动版。|Front trunk, power export|前备箱、外放电|Range drops when towing|拖挂续航大减
+@chevrolet|Chevrolet|雪佛兰|US|1911|Co-founded by racer Louis Chevrolet; became GM's volume brand.|赛车手路易·雪佛兰参与创立，成为通用主力品牌。
+belair|Chevrolet Bel Air (1957)|Bel Air|1950|1975|sd|p|FR|The '57 with tailfins is a symbol of 1950s America.|1957 款尾鳍是美国 50 年代象征。|Style|风格|Drum brakes|鼓刹
+corvette|Chevrolet Corvette (C1–C3)|经典 Corvette|1953|1982|cv|p|FR|America's sports car, with fibreglass bodywork.|玻璃钢车身的美国跑车。|Style|风格|Panel fit|做工|Chevrolet Corvette (C1)
+corvettec8|Chevrolet Corvette (C8)|Corvette C8|2020||sc|p|MR|The first mid-engined Corvette, supercar pace at a lower price.|首款中置 Corvette，超跑性能平价。|Value speed|超值性能||
+camaro|Chevrolet Camaro|大黄蜂 Camaro|1966|2024|cp|p|FR|GM's answer to the Mustang.|通用对抗野马之作。|V8 power|V8 动力|Poor visibility in newer cars|新款视野差
+impala|Chevrolet Impala|Impala|1958|2020|sd|p|FR|A full-size American sedan that sold in millions.|销量数百万的美式大轿车。|Space|宽敞||
+suburban|Chevrolet Suburban|Suburban|1934||suv|p|F4|The longest-running car nameplate still in production.|现存最长寿的车名。|Huge space|超大空间|Thirsty|耗油
+bolt|Chevrolet Bolt EV|Bolt EV|2016||hb|e|EF|A long-range affordable electric hatch.|长续航平价电动车。|Range for price|续航性价比|Large battery recall|大规模电池召回
+@cadillac|Cadillac|凯迪拉克|US|1902|GM's luxury brand, famous for 1950s tailfins and early electric starting.|通用豪华品牌，以尾鳍与电启动先驱闻名。
+eldorado|Cadillac Eldorado (1959)|Eldorado 尾鳍|1953|2002|cv|p|FR|The 1959 model's towering fins are design legend.|1959 款高耸尾鳍是设计传奇。|Glamour|华丽|Huge|巨大
+escalade|Cadillac Escalade|凯雷德|1998||suv|p|F4|A large luxury SUV.|大型豪华 SUV。|Presence|气场|Fuel use|耗油
+@dodge|Dodge|道奇|US|1900|Started by the Dodge brothers; known for muscle cars and trucks.|道奇兄弟创立，以肌肉车著称。
+charger|Dodge Charger|Charger|1966||cp|p|FR|A muscle-car legend of film and drag strip.|影视与直线赛道的肌肉车传奇。|Power|动力|Thirsty|耗油
+challenger|Dodge Challenger|Challenger|1970|2023|cp|p|FR|Retro muscle with huge V8 versions.|复古肌肉车，超大马力版本。|Character|个性|Heavy|车重
+viper|Dodge Viper|蝰蛇 Viper|1991|2017|sp|p|FR|A raw V10 sports car with no frills.|原始 V10 跑车。|Brute force|蛮力|Hot side sills, demanding|侧门槛烫、难驾驭
+@jeep|Jeep|吉普|US|1941|From the WWII military Jeep to today's off-roaders.|从二战军车到今天的越野车。
+willys|Willys MB Jeep|威利斯吉普|1941|1945|box|p|F4|The WWII workhorse that gave all jeeps their name.|二战功臣，“吉普”由此得名。|Go anywhere|哪都能去|No comfort|毫无舒适|Willys MB
+wrangler|Jeep Wrangler|牧马人|1986||box|p|F4|Removable roof and doors, the Jeep icon.|可拆车顶车门的吉普偶像。|Off-road|越野|"Death wobble" steering reports; noisy|“死亡摆振”报告、噪音大
+grandcherokee|Jeep Grand Cherokee|大切诺基|1992||suv|p|F4|A comfortable SUV with real off-road ability.|兼顾舒适与越野。|Versatile|全能|Electrical complaints|电子投诉
+@tesla|Tesla|特斯拉|US|2003|Made electric cars desirable with long range, fast charging and software updates.|以长续航、快充与在线升级让电动车风靡。
+roadster08|Tesla Roadster|Roadster|2008|2012|cv|e|ER|Tesla's first car, based on a Lotus Elise chassis.|特斯拉首车，基于路特斯底盘。|Pioneer|先驱|Old battery costs|旧电池贵
+models|Tesla Model S|Model S|2012|2026|lb|e|E4|The sedan that proved EVs could be fast and long-range.|证明电动车可快可远。|Speed, range|性能续航|Early touchscreen failures|早期中控屏故障
+modelx|Tesla Model X|Model X|2015|2026|suv|e|E4|An SUV with falcon-wing doors.|鹰翼门 SUV。|Space and speed|空间性能|Falcon door faults|鹰翼门故障
+model3|Tesla Model 3|Model 3|2017||sd|e|ER|The mass-market electric sedan.|大众化电动轿车。|Efficiency, charging network|高效、充电网|Panel gaps and ride firmness|缝隙不均、偏硬
+modely|Tesla Model Y|Model Y|2020||cx|e|E4|The world's best-selling car in 2023.|2023 年全球最畅销车型。|Space and efficiency|空间高效|Firm ride on early cars|早期偏硬
+cybertruck|Tesla Cybertruck|Cybertruck|2023||pu|e|E4|A stainless-steel angular electric pickup.|不锈钢棱角电动皮卡。|Unique, fast|独特、快|Several recalls|多次召回
