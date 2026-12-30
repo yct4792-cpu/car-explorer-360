@@ -182,6 +182,7 @@ table.cmp .sil{max-width:110px}
 .stage.night~.illus,.stage.night+.illus{color:#e6ebf3;background:rgba(20,24,30,.72)}
 input[type=checkbox]{min-height:0;width:20px;height:20px;padding:0;margin:0;accent-color:var(--accent)}
 </style>
+<link rel="stylesheet" href="gallery.css">
 </head>
 <body>
 <header id="top">
@@ -4580,6 +4581,7 @@ three/build/three.module.js:
    *)
 */
 </script>
+<script src="photos.js"></script>
 <script>
 (function(){
 'use strict';
@@ -4643,7 +4645,82 @@ function toggleMark(id) { const m = marks(); const i = m.indexOf(id); i < 0 ? m.
 const cmp = () => store.get('cmp', []).filter(id => BY[id]);
 function toggleCmp(id) { const m = cmp(); const i = m.indexOf(id); if (i < 0 && m.length >= 4) { toast(T('Four cars is the most. Remove one first.', '最多比较 4 辆，请先移除一辆。')); return false; } i < 0 ? m.push(id) : m.splice(i, 1); store.set('cmp', m); toast(i < 0 ? T('Added to compare', '已加入比较') : T('Removed from compare', '已移出比较')); return true; }
 
-const card = c => `<a class="card carcard" href="#/car/${c.id}">${silhouette(c)}<b>${esc(cname(c))}</b><span class="muted small">${flagE(BR[c.b].c)} ${esc(years(c))} · ${esc(P(BODY[c.body]))}</span>${c.s ? `<span class="tag">${T('Some specs sourced', '部分参数有出处')}</span>` : ''}</a>`;
+const gallery = window.CAR_PHOTOS || {};
+function photograph(c,large=false){
+ const item=gallery[c.id];
+ const unavailable='<span class="pending">'+T('Photo unavailable','暂无实车照片')+'</span>';
+ if(!item)return unavailable;
+ const [name,author,license,link,url,path]=item;
+ const remote=url.replace(/\/\d+px-/,large?'/960px-':'/500px-');
+ return `<img class="autoPic" ${large?'fetchpriority="high"':'loading="lazy"'} decoding="async" src="${esc(path||remote)}" data-id="${c.id}" alt="${esc(c.n)}" title="${esc(author+' · '+license)}">`;
+}
+document.addEventListener('error',e=>{
+ const img=e.target;
+ if(!img.matches?.('.autoPic'))return;
+ const p=gallery[img.dataset.id];
+ const sources=[p[4].replace(/\/\d+px-/,'/960px-'),p[4].replace('upload.wikimedia.org','thumb.wikimedia.org')];
+ const next=sources[Number(img.dataset.try||0)];
+ img.dataset.try=String(Number(img.dataset.try||0)+1);
+ if(next)img.src=next;
+ else {const label=document.createElement('span');label.className='pending';label.textContent=T('Photo unavailable','暂无实车照片');img.replaceWith(label)}
+},true);
+function credit(c){
+ const p=gallery[c.id];if(!p)return '';
+ const [name,author,license,url]=p;
+ return `<div class="byline"><a data-out target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(name)}">${esc(author||'Wikimedia Commons')}</a> · ${url?`<a data-out target="_blank" rel="noopener" href="${esc(url)}">${esc(license)}</a>`:esc(license)}</div>`
+}
+function swipe(el,go){
+ let x,y;
+ el.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+ el.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>55&&Math.abs(dx)>1.5*Math.abs(e.changedTouches[0].clientY-y))go(dx<0?1:-1)},{passive:true})
+}
+function showroom(){
+ const set=['f40','emas7','p911','myvi','supra','etype','seal','saga','countach','model3','gtr','vios'].map(k=>BY[k]).filter(c=>c&&gallery[c.id]);
+ if(!set.length)return;
+ let pos=0;
+ const el=$('#showroom');
+ function change(d){
+ pos=(pos+d+set.length)%set.length;
+ const c=set[pos];
+ el.innerHTML=`<div class="spread"><a class="cover" href="#/car/${c.id}">${photograph(c,true)}</a>
+ <div class="panel"><div class="issue">${T('Design spotlight','设计特辑')}　 /　${String(pos+1).padStart(2,'0')} — ${set.length}</div>
+ <h1>${esc(cname(c))}</h1><div class="meta">${esc(years(c))}　·　${esc(P(BODY[c.body]))}</div>
+ <div class="tools"><a class="btn" href="#/car/${c.id}">${T('Explore','探索')}　↗</a>
+ <button aria-label="${T('Previous','上一辆')}">←</button><button aria-label="${T('Next','下一辆')}">→</button></div></div></div>${credit(c)}`;
+ $$('button',el).forEach((b,i)=>b.onclick=()=>{change(i?1:-1);$$('button',el)[i].focus({preventScroll:true})});
+ }
+ change(0);swipe(el,change)
+}
+function detailPhoto(c){
+ return `<div class="portrait">${photograph(c,true)}${gallery[c.id]?'<button id="enlarge">'+T('View full photo','查看大图')+' ⤢</button>':''}</div>
+ ${credit(c)}<p class="small muted">${T('A model may span several generations. Trim and year can differ from the specifications below.','同款车可能跨越多代，照片中的年份和配置可能与下方参数不同。')}</p>
+ <details id="lab"><summary>${T('Explore the 3D illustration','探索 3D 示意模型')}</summary><div id="labBody"></div></details>`
+}
+function activatePhoto(c){
+ const lab=$('#lab');
+ const preview=$('.portrait img');
+ if(preview&&gallery[c.id][5].endsWith('.webp')){
+ const hd=new Image();
+ hd.onload=()=>{if(preview.isConnected&&hd.naturalWidth>preview.naturalWidth)preview.src=hd.src};
+ hd.src=gallery[c.id][4];
+ }
+ lab.ontoggle=()=>{
+ if(!lab.open){viewer?.setSpin(false);return}
+ if(!$('#stage')){$('#labBody').innerHTML=viewerHTML(c);wireViewer(c)}
+ };
+ if($('#enlarge'))$('#enlarge').onclick=()=>{
+ const modal=document.createElement('dialog');modal.className='lightbox';
+ modal.innerHTML=`<button aria-label="${T('Close','关闭')}">✕</button>${photograph(c,true)}${credit(c)}`;
+ document.body.append(modal);modal.showModal();
+ const full=new Image();
+ full.onload=()=>{const img=modal.querySelector('img');if(img&&full.naturalWidth>img.naturalWidth)img.src=full.src};
+ full.src=gallery[c.id][4];
+ modal.onclick=e=>{if(e.target.closest('a'))return;if(e.target.tagName==='IMG')modal.classList.toggle('magnify');else modal.close()};
+ modal.onclose=()=>modal.remove()
+ }
+}
+
+const card = c => `<a class="card carcard" href="#/car/${c.id}">${photograph(c)}<b>${esc(cname(c))}</b><span class="muted small">${flagE(BR[c.b].c)} ${esc(years(c))} · ${esc(P(BODY[c.body]))}</span>${c.s ? `<span class="tag">${T('Some specs sourced', '部分参数有出处')}</span>` : ''}</a>`;
 const wikiSearch = q => 'https://en.wikipedia.org/w/index.php?search=' + encodeURIComponent(q);
 const ytSearch = c => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(c.n + ' review');
 
@@ -4663,7 +4740,7 @@ function getViewer(host, c, opts) {
     else viewer.attach(host);
     viewer.setCar(carSpec(c, opts?.paint));
     return viewer;
-  } catch (e) { console.error(e); viewerError = true; viewer = null; host.innerHTML = `<div class="pmsg">${silhouette(c)}<p>${T('This device could not start 3D graphics. The rest of the app still works.', '此设备无法启动 3D 图形，其他功能照常可用。')}</p></div>`; return null; }
+  } catch (e) { console.error(e); viewerError = true; viewer = null; host.innerHTML = `<div class="pmsg">${photograph(c)}<p>${T('This device could not start 3D graphics. The rest of the app still works.', '此设备无法启动 3D 图形，其他功能照常可用。')}</p></div>`; return null; }
 }
 let viewerHooks = {};
 
@@ -4800,26 +4877,33 @@ const view = $('#view');
 function setTitle(t) { document.title = t ? t + ' · Car Explorer 360' : 'Car Explorer 360 — Discover the World’s Cars'; }
 
 const FEATURED = ['myvi', 'etype', 'f40', 'beetle', 'saga', 'model3', 'p911', 'countach', 'hilux', 'sl300', 'modelt', 'seal'];
+function pageCredits(){
+ const title=T('Photo credits','摄影署名');
+ setTitle(title);
+ view.innerHTML=`<div class="wrap"><h2>${title}</h2><p>${T('Wikimedia Commons photographs are resized or converted for display. Each image retains its stated licence. Select a photographer to see the original file and terms.','照片来自维基共享资源，网页显示时会调整尺寸或转换格式。每张照片沿用其标示许可，点击作者可查看原图及条款。')}</p>
+ <div class="grid">${CARS.filter(c=>gallery[c.id]).map(c=>`<div class="card"><a href="#/car/${c.id}">${esc(c.n)}</a>${credit(c)}</div>`).join('')}</div></div>`;
+}
 function pageHome() {
   setTitle('');
   const c = BY[FEATURED[Math.floor(Date.now() / 864e5) % FEATURED.length]] || CARS[0];
   const countries = Object.keys(CO).filter(k => CARS.some(x => BR[x.b].c === k));
   const decades = [...new Set(CARS.map(x => Math.floor(x.y0 / 10) * 10))].sort();
   view.innerHTML = `<div class="wrap">
-    <h1>${T('Discover the world’s cars', '探索世界名车')}</h1>
-    <p class="lead muted">${T(`${CARS.length} models from ${Object.keys(BR).length} brands, with 3D views you can walk around and sit inside.`, `${Object.keys(BR).length} 个品牌、${CARS.length} 款车型，3D 视角可绕车走动、坐进车内。`)}</p>
-    <div class="herocard card"><div class="stage hero3d" id="hero"></div><div class="herofoot"><div><span class="kicker">${T('Car of the day', '今日车型')}</span><b>${esc(cname(c))}</b><span class="muted small">${esc(years(c))} · ${esc(brandName(c.b))}</span></div><a class="btn" href="#/car/${c.id}">${T('Explore', '进入')}</a></div><p class="small muted illus2">${T('Illustration, not an exact copy', '示意图，并非精确复制')}</p></div>
+    <div id="showroom"></div>
+    <div class="sectionhead"><h2>${T('Photo garage','实车图库')}</h2><a href="#/browse">${T('All cars','全部车型')} (${CARS.length}) →</a></div>
+    <div class="lineup">${['emas7','myvi','vios','p911','gtr','seal','etype','saga'].map(k=>card(BY[k])).join('')}</div>
     <h2>${T('By country', '按国家')}</h2>
     <div class="grid tight">${countries.map(k => `<a class="card tile" href="#/browse/co=${k}"><i>${flagE(k)}</i><b>${esc(coName(k))}</b><span class="muted small">${CARS.filter(x => BR[x.b].c === k).length} ${T('models', '款')}</span></a>`).join('')}</div>
     <h2>${T('By body type', '按车身类型')}</h2>
-    <div class="grid tight">${Object.keys(BODY).filter(b => CARS.some(x => x.body === b)).map(b => `<a class="card tile" href="#/browse/body=${b}">${silhouette({body: b, id: b})}<b>${esc(P(BODY[b]))}</b><span class="muted small">${CARS.filter(x => x.body === b).length}</span></a>`).join('')}</div>
+    <div class="grid tight">${Object.keys(BODY).filter(b => CARS.some(x => x.body === b)).map(b => `<a class="card tile" href="#/browse/body=${b}">${photograph(CARS.find(x=>x.body===b&&gallery[x.id])||CARS.find(x=>x.body===b))}<b>${esc(P(BODY[b]))}</b><span class="muted small">${CARS.filter(x => x.body === b).length}</span></a>`).join('')}</div>
     <h2>${T('By decade first sold', '按问世年代')}</h2>
     <div class="row">${decades.map(d => `<a class="chip" href="#/browse/dec=${d}">${d}s</a>`).join('')}</div>
     <h2>${T('Quick routes', '快速入口')}</h2>
     <div class="row">${[['cat=ev', '⚡ Electric', '⚡ 电动车'], ['cat=classic', '🕰️ Classics', '🕰️ 经典车'], ['cat=current', '🆕 On sale now', '🆕 现款'], ['co=MY', '🇲🇾 Proton & Perodua', '🇲🇾 普腾与第二国产车'], ['src=1', '📋 With sourced specs', '📋 参数有出处']].map(([q, en, zh]) => `<a class="chip" href="#/browse/${q}">${T(en, zh)}</a>`).join('')}<a class="chip" href="#/brands">🏷️ ${T('All brands', '全部品牌')}</a></div>
+    <p><a href="#/credits">${T('Photo credits and licences','摄影署名与许可')} ↗</a></p>
     <div class="callout warn small"><p>${T(`About the facts: ${D.sourced} models show specs read from Wikipedia, with the date. All other specs say “Not available”. Years, body type, stories, strengths and problems were written by AI from general knowledge and were not checked.`, `资料说明：${D.sourced} 款车型的参数摘自维基百科并注明日期，其余参数显示“暂无资料”。年份、车身类型、故事、优缺点由 AI 依一般知识撰写，未经核实。`)}</p></div>
   </div>`;
-  const v = getViewer($('#hero'), c); if (v) { viewerHooks = {}; v.setSpin(true); }
+  showroom();
 }
 
 function parseQuery(s) { return Object.fromEntries((s || '').split('&').filter(Boolean).map(p => p.split('=').map(decodeURIComponent))); }
@@ -4888,7 +4972,7 @@ function pageCar(id) {
     <div class="crumbs small"><a href="#/brand/${c.b}">${flagE(b.c)} ${esc(brandName(c.b))}</a> · ${esc(years(c))}</div>
     <h2>${esc(cname(c))}${LANG === 'zh' && c.z !== c.n ? `<small class="muted"> ${esc(c.n)}</small>` : ''}</h2>
     <div class="row"><button type="button" id="mk" class="${isMarked(id) ? 'on' : ''}">★ ${T('Save', '收藏')}</button><button type="button" id="cp" class="${cmp().includes(id) ? 'on' : ''}">📊 ${T('Compare', '比较')}</button><span class="chip">${esc(P(BODY[c.body]))}</span><span class="chip">${esc(P(PT[c.pt]))}</span></div>
-    ${viewerHTML(c)}
+    ${detailPhoto(c)}
     <div class="scroller jump">${[['story', 'Story', '故事'], ['specs', 'Specs', '参数'], ['photos', 'Photos', '照片'], ['video', 'Video', '视频'], ['rivals', 'Rivals', '对手'], ['notes', 'My notes', '笔记']].map(([k, en, zh]) => `<button type="button" class="chip" data-jump="${k}">${T(en, zh)}</button>`).join('')}</div>
     <section id="s-story"><h3>${T('Design story and technology', '设计故事与技术')}</h3>
       <p class="lead">${esc(P(c.d))}</p>
@@ -4899,14 +4983,14 @@ function pageCar(id) {
       <dl class="facts">${SPEC_ROWS.map(([k, en, zh]) => `<dt>${T(en, zh)}</dt><dd>${s && s[k] ? esc(s[k]) : `<span class="muted">${NA()}</span>`}</dd>`).join('')}</dl>
       ${s ? `<p class="src">${T('Source: Wikipedia, ', '来源：维基百科《')}<a href="https://en.wikipedia.org/wiki/${esc(s.page)}">${esc(decodeURIComponent(s.page).replace(/_/g, ' '))}</a>${T('', '》')} · ${T('page copy dated ', '页面副本日期 ')}${esc(s.date)}. ${T('Read by an AI tool and not checked against a second source. Figures belong to the version named; other versions differ.', '由 AI 工具读取，未用第二来源核对；数据只对应所列版本。')}</p>` : `<p class="src">${T('No specs have been checked for this car yet, so none are shown. You can load its Wikipedia summary box below.', '此车参数尚未查证，故不显示。可在下方载入维基百科资料框。')}</p>`}
       <div id="ibox"></div></section>
-    <section id="s-photos"><h3>${T('Photos', '照片')}</h3><div id="photos"></div></section>
+    <section id="s-photos"><h3>${T('Photos', '照片')}</h3><p class="muted small">${T('These extra photos may show related models, parts or other generations.','额外照片可能包含相关车型、零件或不同代的车型。')}</p><div id="photos"></div></section>
     <section id="s-video"><h3>${T('Video review', '视频评测')}</h3>
       ${c.v ? `<a class="videocard" href="https://www.youtube.com/watch?v=${c.v[0]}"><span aria-hidden="true" class="play"></span><b>${esc(c.v[1])}</b></a><p class="src">YouTube · ${T('found by web search on ', '经网络搜索找到于 ')}${D.built}. ${T('It plays outside the claude.ai preview.', '需在 claude.ai 预览之外播放。')}</p>` : `<p class="muted">${T('No checked video for this car yet.', '此车暂无查证过的视频。')}</p><a class="chip" data-out href="${esc(ytSearch(c))}" target="_blank" rel="noopener">${T('Search YouTube', '在 YouTube 搜索')} ↗</a>`}
       <p><a class="chip" href="${esc(wikiSearch(c.wiki))}">${T('Read on Wikipedia', '阅读维基百科')}</a></p></section>
     <section id="s-rivals"><h3>${T('Rivals from the same class and era', '同级同期对手')}</h3><p class="src">${T('Picked automatically by body type and years.', '按车身类型与年份自动挑选。')}</p><div class="grid cars">${similar(c).map(card).join('') || `<p class="muted">${NA()}</p>`}</div></section>
     <section id="s-notes"><h3>${T('My notes', '我的笔记')}</h3><textarea id="note" rows="4" placeholder="${T('Kept on this device only.', '只保存在本机。')}" aria-label="${T('My notes', '我的笔记')}">${esc(notes[id] || '')}</textarea></section>
   </div>`;
-  wireViewer(c);
+  activatePhoto(c);
   $('#mk').onclick = e => { toggleMark(id); e.currentTarget.classList.toggle('on', isMarked(id)); };
   $('#cp').onclick = e => { toggleCmp(id); e.currentTarget.classList.toggle('on', cmp().includes(id)); };
   $$('[data-jump]').forEach(btn => btn.onclick = () => $('#s-' + btn.dataset.jump).scrollIntoView({behavior: 'smooth'}));
@@ -4914,10 +4998,10 @@ function pageCar(id) {
   liveBlock($('#ibox'), T('Load Wikipedia’s summary box', '载入维基百科资料框'), () => infobox(c), (el, r) => {
     el.innerHTML = `${closestNote(r)}<h4>${esc(r.title)}</h4>${r.rows.length ? `<dl class="facts">${r.rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : `<p class="muted">${NA()}</p>`}<p class="src">${T('Live from Wikipedia (CC BY-SA), loaded ', '实时来自维基百科（CC BY-SA），载入于 ')}${new Date().toISOString().slice(0, 10)}.</p>`;
   });
-  const goPhotos = liveBlock($('#photos'), T('Load photos from Wikimedia Commons', '从维基共享资源载入照片'), () => carPhotos(c), (el, r) => {
+  liveBlock($('#photos'), T('Load related article photos', '载入相关文章照片'), () => carPhotos(c), (el, r) => {
     el.innerHTML = `${closestNote(r)}${r.list.length ? `<div class="photos">${r.list.map(p => `<figure><img src="${esc(p.src)}" alt="${esc(p.name.replace(/\.\w+$/, ''))}" loading="lazy"><figcaption>${esc(p.by || T('Author not stated', '作者未注明'))} · ${esc(p.lic)} · <a data-out href="${esc(p.page)}" target="_blank" rel="noopener">${T('file page', '文件页')} ↗</a></figcaption></figure>`).join('')}</div><p class="src">${T('Photos from the Wikipedia article on ', '照片取自维基百科条目 ')}“${esc(r.title)}”. ${T('A photo may show a different version or year.', '照片可能为其他版本或年款。')}</p>` : `<p class="muted">${NA()}</p>`}`;
   });
-  if (goPhotos && navigator.onLine && 'IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { io.disconnect(); if ($('#photos button')) goPhotos(); } }); io.observe($('#photos')); }
+
 }
 
 function pageBrands() {
@@ -4945,7 +5029,7 @@ function pageCompare() {
   view.innerHTML = `<div class="wrap"><h2>${T('Compare up to 4 cars', '比较最多 4 辆车')}</h2>
     <div class="row">${cs.map(c => `<button type="button" data-rm="${c.id}">${esc(cname(c))} ✕</button>`).join('')}</div>
     ${ids.length < 4 ? `<input id="cq" type="search" list="carlist" placeholder="${T('Add a car: type its name', '添加车型：输入名称')}" aria-label="${T('Add a car', '添加车型')}"><datalist id="carlist">${CARS.map(c => `<option value="${esc(cname(c))}">`).join('')}</datalist><div class="row" id="sugg"></div>` : ''}
-    ${cs.length ? `<div class="scroll"><table class="cmp"><thead><tr><th></th>${cs.map(c => `<th><a href="#/car/${c.id}">${silhouette(c)}${esc(cname(c))}</a></th>`).join('')}</tr></thead><tbody>${rows.map(([en, zh, f]) => `<tr><th>${T(en, zh)}</th>${cs.map(c => `<td>${esc(f(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    ${cs.length ? `<div class="scroll"><table class="cmp"><thead><tr><th></th>${cs.map(c => `<th><a href="#/car/${c.id}">${photograph(c)}${esc(cname(c))}</a></th>`).join('')}</tr></thead><tbody>${rows.map(([en, zh, f]) => `<tr><th>${T(en, zh)}</th>${cs.map(c => `<td>${esc(f(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
     <h3>${T('Charts', '图表')}</h3><p class="src">${T('Only sourced figures are drawn. Check the version and the 0–100 basis in the table (some are 0–60 mph or maker claims).', '图表仅用有出处的数据；请在表格中确认版本与加速测试口径（部分为 0–60 英里或厂方数据）。')}</p>
     ${chart('power', 'Power (PS)', '功率 (PS)', ' PS')}${chart('torque', 'Torque (Nm)', '扭矩 (Nm)', ' Nm')}${chart('acc', 'Acceleration, seconds (shorter is quicker)', '加速秒数（越短越快）', ' s')}${chart('top', 'Top speed (km/h)', '极速 (km/h)', ' km/h')}${chart('kg', 'Weight (kg, first figure given)', '车重（取第一个数值）', ' kg')}${chart('L', 'Length (mm)', '车长 (mm)', ' mm')}`
     : `<p class="muted">${T('Nothing to compare yet. Add cars here or with the Compare button on a car’s page.', '尚未添加车型。可在此添加，或在车型页按“比较”。')}</p><button type="button" id="demo">${T('Try Myvi, Axia and Saga', '示例：Myvi、Axia、Saga')}</button>`}
@@ -5241,10 +5325,10 @@ function route() {
   const h = location.hash || '#/home';
   if (lastHash) scrolls[lastHash] = scrollY;
   lastHash = h;
-  closePop(); stopLesson(); viewerHooks = {}; document.body.classList.remove('vmax');
+  document.querySelector('dialog.lightbox')?.close(); closePop(); stopLesson(); viewerHooks = {}; document.body.classList.remove('vmax');
   if (viewer) { viewer.walk(0, 0); viewer.setSpin(false); }
   const [, page = 'home', arg = ''] = h.split('/');
-  ({home: pageHome, browse: pageBrowse, car: pageCar, brands: pageBrands, brand: pageBrand, compare: pageCompare, learn: pageLearn, saved: pageSaved}[page] || pageMissing)(arg);
+  ({credits: pageCredits, home: pageHome, browse: pageBrowse, car: pageCar, brands: pageBrands, brand: pageBrand, compare: pageCompare, learn: pageLearn, saved: pageSaved}[page] || pageMissing)(arg);
   const tab = {car: 'browse', brands: 'browse', brand: 'browse'}[page] || page;
   $$('#nav a').forEach(a => { const on = a.dataset.r === tab; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   scrollTo({top: page === 'car' ? 0 : scrolls[h] || 0, behavior: 'instant'});
